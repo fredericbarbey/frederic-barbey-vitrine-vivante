@@ -3,6 +3,8 @@
 - [x] Remplacer « Mentor en spiritualité » par « Enseignant spirituel et thérapeute transpersonnel »
 - [x] Lot 2 : 15 pages + redirections /accueil/ et /page-d-exemple/
 - [x] Boutique : redirections vers / et vérification des liens
-- [ ] Formulaire contact : brancher l'envoi, attend le destinataire choisi par le COO
-- [ ] Formulaire Brevo : fenêtre désactivée, attend une nouvelle adresse (BREVO_FORM_URL)
+- [ ] Formulaire contact : destinataire contact@fredericbarbey.com choisi ; attend accord du COO sur le service et sur tout essai avant branchement
+- [ ] Formulaire Brevo : emplacement vide conservé ; décision de Frédéric en attente
 - [x] Lot 3 : 29 articles, catégories, pages application, redirections, sitemap
+- [x] Lot 4 : proposition d’envoi sans activation, emplacement Brevo vide, inventaire des codes dans les sources conservées
+- [ ] Lot 4 : activation des codes sur les deux domaines autorisés uniquement ; attend choix de consentement et vérification des restrictions Meta concernant les données sensibles
