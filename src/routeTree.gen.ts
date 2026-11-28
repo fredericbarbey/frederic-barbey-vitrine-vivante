@@ -10,12 +10,58 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AccueilRouteImport } from './routes/accueil'
+import { Route as ActuRouteImport } from './routes/actu'
+import { Route as AppEnneagramme2RouteImport } from './routes/app-enneagramme-2'
+import { Route as AppOracleRouteImport } from './routes/app-oracle'
+import { Route as CertificationsRouteImport } from './routes/certifications'
 import { Route as CoachingRouteImport } from './routes/coaching'
+import { Route as ConditionsGeneralesDeVenteRouteImport } from './routes/conditions-generales-de-vente'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as HistoireRouteImport } from './routes/histoire'
+import { Route as LivresRouteImport } from './routes/livres'
+import { Route as MailsPrivesRouteImport } from './routes/mails-prives'
+import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
+import { Route as OutilsPratiquesRouteImport } from './routes/outils-pratiques'
+import { Route as PageDExempleRouteImport } from './routes/page-d-exemple'
+import { Route as PolitiqueDeConfidentialiteRouteImport } from './routes/politique-de-confidentialite'
+import { Route as PresseEtRencontresRouteImport } from './routes/presse-et-rencontres'
+import { Route as StagesRouteImport } from './routes/stages'
+import { Route as VieAnterieureRouteImport } from './routes/vie-anterieure'
+import { Route as YoutubeRouteImport } from './routes/youtube'
+import { Route as BoutiqueSplatRouteImport } from './routes/boutique/$'
+import { Route as CommanderSplatRouteImport } from './routes/commander/$'
+import { Route as MonCompteSplatRouteImport } from './routes/mon-compte/$'
+import { Route as PanierSplatRouteImport } from './routes/panier/$'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccueilRoute = AccueilRouteImport.update({
+  id: '/accueil',
+  path: '/accueil',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ActuRoute = ActuRouteImport.update({
+  id: '/actu',
+  path: '/actu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppEnneagramme2Route = AppEnneagramme2RouteImport.update({
+  id: '/app-enneagramme-2',
+  path: '/app-enneagramme-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppOracleRoute = AppOracleRouteImport.update({
+  id: '/app-oracle',
+  path: '/app-oracle',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificationsRoute = CertificationsRouteImport.update({
+  id: '/certifications',
+  path: '/certifications',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CoachingRoute = CoachingRouteImport.update({
@@ -23,40 +69,279 @@ const CoachingRoute = CoachingRouteImport.update({
   path: '/coaching',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConditionsGeneralesDeVenteRoute =
+  ConditionsGeneralesDeVenteRouteImport.update({
+    id: '/conditions-generales-de-vente',
+    path: '/conditions-generales-de-vente',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HistoireRoute = HistoireRouteImport.update({
   id: '/histoire',
   path: '/histoire',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LivresRoute = LivresRouteImport.update({
+  id: '/livres',
+  path: '/livres',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MailsPrivesRoute = MailsPrivesRouteImport.update({
+  id: '/mails-prives',
+  path: '/mails-prives',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
+  id: '/mentions-legales',
+  path: '/mentions-legales',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OutilsPratiquesRoute = OutilsPratiquesRouteImport.update({
+  id: '/outils-pratiques',
+  path: '/outils-pratiques',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PageDExempleRoute = PageDExempleRouteImport.update({
+  id: '/page-d-exemple',
+  path: '/page-d-exemple',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PolitiqueDeConfidentialiteRoute =
+  PolitiqueDeConfidentialiteRouteImport.update({
+    id: '/politique-de-confidentialite',
+    path: '/politique-de-confidentialite',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PresseEtRencontresRoute = PresseEtRencontresRouteImport.update({
+  id: '/presse-et-rencontres',
+  path: '/presse-et-rencontres',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StagesRoute = StagesRouteImport.update({
+  id: '/stages',
+  path: '/stages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VieAnterieureRoute = VieAnterieureRouteImport.update({
+  id: '/vie-anterieure',
+  path: '/vie-anterieure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const YoutubeRoute = YoutubeRouteImport.update({
+  id: '/youtube',
+  path: '/youtube',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BoutiqueSplatRoute = BoutiqueSplatRouteImport.update({
+  id: '/boutique/$',
+  path: '/boutique/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommanderSplatRoute = CommanderSplatRouteImport.update({
+  id: '/commander/$',
+  path: '/commander/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MonCompteSplatRoute = MonCompteSplatRouteImport.update({
+  id: '/mon-compte/$',
+  path: '/mon-compte/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PanierSplatRoute = PanierSplatRouteImport.update({
+  id: '/panier/$',
+  path: '/panier/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/accueil': typeof AccueilRoute
+  '/actu': typeof ActuRoute
+  '/app-enneagramme-2': typeof AppEnneagramme2Route
+  '/app-oracle': typeof AppOracleRoute
+  '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/contact': typeof ContactRoute
   '/histoire': typeof HistoireRoute
+  '/livres': typeof LivresRoute
+  '/mails-prives': typeof MailsPrivesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
+  '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/page-d-exemple': typeof PageDExempleRoute
+  '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
+  '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/stages': typeof StagesRoute
+  '/vie-anterieure': typeof VieAnterieureRoute
+  '/youtube': typeof YoutubeRoute
+  '/boutique/$': typeof BoutiqueSplatRoute
+  '/commander/$': typeof CommanderSplatRoute
+  '/mon-compte/$': typeof MonCompteSplatRoute
+  '/panier/$': typeof PanierSplatRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/accueil': typeof AccueilRoute
+  '/actu': typeof ActuRoute
+  '/app-enneagramme-2': typeof AppEnneagramme2Route
+  '/app-oracle': typeof AppOracleRoute
+  '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/contact': typeof ContactRoute
   '/histoire': typeof HistoireRoute
+  '/livres': typeof LivresRoute
+  '/mails-prives': typeof MailsPrivesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
+  '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/page-d-exemple': typeof PageDExempleRoute
+  '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
+  '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/stages': typeof StagesRoute
+  '/vie-anterieure': typeof VieAnterieureRoute
+  '/youtube': typeof YoutubeRoute
+  '/boutique/$': typeof BoutiqueSplatRoute
+  '/commander/$': typeof CommanderSplatRoute
+  '/mon-compte/$': typeof MonCompteSplatRoute
+  '/panier/$': typeof PanierSplatRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/accueil': typeof AccueilRoute
+  '/actu': typeof ActuRoute
+  '/app-enneagramme-2': typeof AppEnneagramme2Route
+  '/app-oracle': typeof AppOracleRoute
+  '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/contact': typeof ContactRoute
   '/histoire': typeof HistoireRoute
+  '/livres': typeof LivresRoute
+  '/mails-prives': typeof MailsPrivesRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
+  '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/page-d-exemple': typeof PageDExempleRoute
+  '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
+  '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/stages': typeof StagesRoute
+  '/vie-anterieure': typeof VieAnterieureRoute
+  '/youtube': typeof YoutubeRoute
+  '/boutique/$': typeof BoutiqueSplatRoute
+  '/commander/$': typeof CommanderSplatRoute
+  '/mon-compte/$': typeof MonCompteSplatRoute
+  '/panier/$': typeof PanierSplatRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/coaching' | '/histoire'
+  fullPaths:
+    | '/'
+    | '/accueil'
+    | '/actu'
+    | '/app-enneagramme-2'
+    | '/app-oracle'
+    | '/certifications'
+    | '/coaching'
+    | '/conditions-generales-de-vente'
+    | '/contact'
+    | '/histoire'
+    | '/livres'
+    | '/mails-prives'
+    | '/mentions-legales'
+    | '/outils-pratiques'
+    | '/page-d-exemple'
+    | '/politique-de-confidentialite'
+    | '/presse-et-rencontres'
+    | '/stages'
+    | '/vie-anterieure'
+    | '/youtube'
+    | '/boutique/$'
+    | '/commander/$'
+    | '/mon-compte/$'
+    | '/panier/$'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/coaching' | '/histoire'
-  id: '__root__' | '/' | '/coaching' | '/histoire'
+  to:
+    | '/'
+    | '/accueil'
+    | '/actu'
+    | '/app-enneagramme-2'
+    | '/app-oracle'
+    | '/certifications'
+    | '/coaching'
+    | '/conditions-generales-de-vente'
+    | '/contact'
+    | '/histoire'
+    | '/livres'
+    | '/mails-prives'
+    | '/mentions-legales'
+    | '/outils-pratiques'
+    | '/page-d-exemple'
+    | '/politique-de-confidentialite'
+    | '/presse-et-rencontres'
+    | '/stages'
+    | '/vie-anterieure'
+    | '/youtube'
+    | '/boutique/$'
+    | '/commander/$'
+    | '/mon-compte/$'
+    | '/panier/$'
+  id:
+    | '__root__'
+    | '/'
+    | '/accueil'
+    | '/actu'
+    | '/app-enneagramme-2'
+    | '/app-oracle'
+    | '/certifications'
+    | '/coaching'
+    | '/conditions-generales-de-vente'
+    | '/contact'
+    | '/histoire'
+    | '/livres'
+    | '/mails-prives'
+    | '/mentions-legales'
+    | '/outils-pratiques'
+    | '/page-d-exemple'
+    | '/politique-de-confidentialite'
+    | '/presse-et-rencontres'
+    | '/stages'
+    | '/vie-anterieure'
+    | '/youtube'
+    | '/boutique/$'
+    | '/commander/$'
+    | '/mon-compte/$'
+    | '/panier/$'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AccueilRoute: typeof AccueilRoute
+  ActuRoute: typeof ActuRoute
+  AppEnneagramme2Route: typeof AppEnneagramme2Route
+  AppOracleRoute: typeof AppOracleRoute
+  CertificationsRoute: typeof CertificationsRoute
   CoachingRoute: typeof CoachingRoute
+  ConditionsGeneralesDeVenteRoute: typeof ConditionsGeneralesDeVenteRoute
+  ContactRoute: typeof ContactRoute
   HistoireRoute: typeof HistoireRoute
+  LivresRoute: typeof LivresRoute
+  MailsPrivesRoute: typeof MailsPrivesRoute
+  MentionsLegalesRoute: typeof MentionsLegalesRoute
+  OutilsPratiquesRoute: typeof OutilsPratiquesRoute
+  PageDExempleRoute: typeof PageDExempleRoute
+  PolitiqueDeConfidentialiteRoute: typeof PolitiqueDeConfidentialiteRoute
+  PresseEtRencontresRoute: typeof PresseEtRencontresRoute
+  StagesRoute: typeof StagesRoute
+  VieAnterieureRoute: typeof VieAnterieureRoute
+  YoutubeRoute: typeof YoutubeRoute
+  BoutiqueSplatRoute: typeof BoutiqueSplatRoute
+  CommanderSplatRoute: typeof CommanderSplatRoute
+  MonCompteSplatRoute: typeof MonCompteSplatRoute
+  PanierSplatRoute: typeof PanierSplatRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -68,11 +353,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/accueil': {
+      id: '/accueil'
+      path: '/accueil'
+      fullPath: '/accueil'
+      preLoaderRoute: typeof AccueilRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actu': {
+      id: '/actu'
+      path: '/actu'
+      fullPath: '/actu'
+      preLoaderRoute: typeof ActuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app-enneagramme-2': {
+      id: '/app-enneagramme-2'
+      path: '/app-enneagramme-2'
+      fullPath: '/app-enneagramme-2'
+      preLoaderRoute: typeof AppEnneagramme2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app-oracle': {
+      id: '/app-oracle'
+      path: '/app-oracle'
+      fullPath: '/app-oracle'
+      preLoaderRoute: typeof AppOracleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certifications': {
+      id: '/certifications'
+      path: '/certifications'
+      fullPath: '/certifications'
+      preLoaderRoute: typeof CertificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/coaching': {
       id: '/coaching'
       path: '/coaching'
       fullPath: '/coaching'
       preLoaderRoute: typeof CoachingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conditions-generales-de-vente': {
+      id: '/conditions-generales-de-vente'
+      path: '/conditions-generales-de-vente'
+      fullPath: '/conditions-generales-de-vente'
+      preLoaderRoute: typeof ConditionsGeneralesDeVenteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/histoire': {
@@ -82,13 +416,132 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HistoireRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/livres': {
+      id: '/livres'
+      path: '/livres'
+      fullPath: '/livres'
+      preLoaderRoute: typeof LivresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mails-prives': {
+      id: '/mails-prives'
+      path: '/mails-prives'
+      fullPath: '/mails-prives'
+      preLoaderRoute: typeof MailsPrivesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mentions-legales': {
+      id: '/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/mentions-legales'
+      preLoaderRoute: typeof MentionsLegalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/outils-pratiques': {
+      id: '/outils-pratiques'
+      path: '/outils-pratiques'
+      fullPath: '/outils-pratiques'
+      preLoaderRoute: typeof OutilsPratiquesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/page-d-exemple': {
+      id: '/page-d-exemple'
+      path: '/page-d-exemple'
+      fullPath: '/page-d-exemple'
+      preLoaderRoute: typeof PageDExempleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politique-de-confidentialite': {
+      id: '/politique-de-confidentialite'
+      path: '/politique-de-confidentialite'
+      fullPath: '/politique-de-confidentialite'
+      preLoaderRoute: typeof PolitiqueDeConfidentialiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/presse-et-rencontres': {
+      id: '/presse-et-rencontres'
+      path: '/presse-et-rencontres'
+      fullPath: '/presse-et-rencontres'
+      preLoaderRoute: typeof PresseEtRencontresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stages': {
+      id: '/stages'
+      path: '/stages'
+      fullPath: '/stages'
+      preLoaderRoute: typeof StagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vie-anterieure': {
+      id: '/vie-anterieure'
+      path: '/vie-anterieure'
+      fullPath: '/vie-anterieure'
+      preLoaderRoute: typeof VieAnterieureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/youtube': {
+      id: '/youtube'
+      path: '/youtube'
+      fullPath: '/youtube'
+      preLoaderRoute: typeof YoutubeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/boutique/$': {
+      id: '/boutique/$'
+      path: '/boutique/$'
+      fullPath: '/boutique/$'
+      preLoaderRoute: typeof BoutiqueSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commander/$': {
+      id: '/commander/$'
+      path: '/commander/$'
+      fullPath: '/commander/$'
+      preLoaderRoute: typeof CommanderSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mon-compte/$': {
+      id: '/mon-compte/$'
+      path: '/mon-compte/$'
+      fullPath: '/mon-compte/$'
+      preLoaderRoute: typeof MonCompteSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/panier/$': {
+      id: '/panier/$'
+      path: '/panier/$'
+      fullPath: '/panier/$'
+      preLoaderRoute: typeof PanierSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AccueilRoute: AccueilRoute,
+  ActuRoute: ActuRoute,
+  AppEnneagramme2Route: AppEnneagramme2Route,
+  AppOracleRoute: AppOracleRoute,
+  CertificationsRoute: CertificationsRoute,
   CoachingRoute: CoachingRoute,
+  ConditionsGeneralesDeVenteRoute: ConditionsGeneralesDeVenteRoute,
+  ContactRoute: ContactRoute,
   HistoireRoute: HistoireRoute,
+  LivresRoute: LivresRoute,
+  MailsPrivesRoute: MailsPrivesRoute,
+  MentionsLegalesRoute: MentionsLegalesRoute,
+  OutilsPratiquesRoute: OutilsPratiquesRoute,
+  PageDExempleRoute: PageDExempleRoute,
+  PolitiqueDeConfidentialiteRoute: PolitiqueDeConfidentialiteRoute,
+  PresseEtRencontresRoute: PresseEtRencontresRoute,
+  StagesRoute: StagesRoute,
+  VieAnterieureRoute: VieAnterieureRoute,
+  YoutubeRoute: YoutubeRoute,
+  BoutiqueSplatRoute: BoutiqueSplatRoute,
+  CommanderSplatRoute: CommanderSplatRoute,
+  MonCompteSplatRoute: MonCompteSplatRoute,
+  PanierSplatRoute: PanierSplatRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

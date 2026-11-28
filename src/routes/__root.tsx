@@ -109,7 +109,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body>
+      <body className="elementor-kit-143">
         {children}
         <Scripts />
       </body>
@@ -131,8 +131,16 @@ function RootComponent() {
       e.preventDefault();
       router.history.push(href);
     };
+    // Formulaires sans envoi branché (ex. contact) : rien ne part.
+    const onSubmit = (e: SubmitEvent) => {
+      if ((e.target as HTMLElement | null)?.closest("form[data-fb-nosend]")) e.preventDefault();
+    };
     document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
+    document.addEventListener("submit", onSubmit);
+    return () => {
+      document.removeEventListener("click", onClick);
+      document.removeEventListener("submit", onSubmit);
+    };
   }, [router]);
 
   return (

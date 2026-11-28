@@ -35,3 +35,7 @@ use the editor.
 - Site name and identity phrase live only in src/config/site.ts.
 - Router uses trailingSlash "always" to match the original URLs.
 - A root click handler turns internal <a href="/..."> into client navigation.
+- Lot-2+ pages are generated from the original HTML (normalised with html5lib to avoid hydration mismatches) and wrapped in a div carrying the original body classes; `body.` selectors in page styles are rewritten to `.fb-wp-body.`.
+- WordPress/Elementor shared CSS lives in src/wp-site.css (loaded before fb-site.css); each page's own Elementor post-<id>.css stays inline in its content file because some contain unscoped rules.
+- Forms marked data-fb-nosend are blocked by the root submit handler (contact form until a recipient is chosen).
+- Old shop URLs (/boutique, /panier, /commander, /mon-compte and sub-paths) redirect to / via splat routes.
