@@ -39,3 +39,4 @@ use the editor.
 - WordPress/Elementor shared CSS lives in src/wp-site.css (loaded before fb-site.css); each page's own Elementor post-<id>.css stays inline in its content file because some contain unscoped rules.
 - Forms marked data-fb-nosend are blocked by the root submit handler (contact form until a recipient is chosen).
 - Old shop URLs (/boutique, /panier, /commander, /mon-compte and sub-paths) redirect to / via splat routes.
+- Georgia headings get a local("Georgia") then Gelasio @font-face in src/styles.css so devices without Georgia render like the original.
