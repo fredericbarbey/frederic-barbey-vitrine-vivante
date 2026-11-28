@@ -5,6 +5,7 @@ import { InternalNav } from "@/components/site/InternalNav";
 import { pageHead } from "@/config/site";
 
 export const Route = createFileRoute("/coaching")({
+  staticData: { sitemap: true },
   head: () =>
     pageHead(
       "Séance de Résonance Coactive avec Frédéric Barbey",

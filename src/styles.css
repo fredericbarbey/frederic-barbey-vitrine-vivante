@@ -160,3 +160,6 @@
 /* Georgia fallback: identical rendering on devices without Georgia (Gelasio, metric-compatible) */
 @font-face{font-family:Georgia;src:local("Georgia"),url("/fonts/gelasio.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:Georgia;src:local("Georgia Italic"),local("Georgia-Italic"),url("/fonts/gelasio-italic.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+
+/* Article content lists: undo the Tailwind reset so bullets show as on the original */
+.elementor-widget-theme-post-content :is(ul, ol) { list-style: revert; padding-inline-start: revert; margin: revert; }

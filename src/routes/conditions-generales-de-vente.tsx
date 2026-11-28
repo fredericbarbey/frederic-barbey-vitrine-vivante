@@ -5,6 +5,7 @@ import { InternalNav } from "@/components/site/InternalNav";
 import { pageHead } from "@/config/site";
 
 export const Route = createFileRoute("/conditions-generales-de-vente")({
+  staticData: { sitemap: true },
   head: () => pageHead("Conditions Générales de Vente - Frédéric Barbey", "Vente en ligne - Services à distance", "/conditions-generales-de-vente/"),
   component: Page,
 });

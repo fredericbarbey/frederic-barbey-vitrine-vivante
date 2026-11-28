@@ -14,25 +14,65 @@ import { Route as AccueilRouteImport } from './routes/accueil'
 import { Route as ActuRouteImport } from './routes/actu'
 import { Route as AppEnneagramme2RouteImport } from './routes/app-enneagramme-2'
 import { Route as AppOracleRouteImport } from './routes/app-oracle'
+import { Route as AtelierExperienceThononLesBains27JuinRouteImport } from './routes/atelier-experience-thonon-les-bains-27-juin'
+import { Route as CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRouteImport } from './routes/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+import { Route as CertificationNghNationalGuildOfHypnotistsRouteImport } from './routes/certification-ngh-national-guild-of-hypnotists'
 import { Route as CertificationsRouteImport } from './routes/certifications'
 import { Route as CoachingRouteImport } from './routes/coaching'
+import { Route as CollaborationExceptionnelleAvecMentalWavesRouteImport } from './routes/collaboration-exceptionnelle-avec-mental-waves'
 import { Route as ConditionsGeneralesDeVenteRouteImport } from './routes/conditions-generales-de-vente'
+import { Route as ConferenceExperienceThononLesBains26JuinRouteImport } from './routes/conference-experience-thonon-les-bains-26-juin'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DedicaceCulturaBayonne30MaiRouteImport } from './routes/dedicace-cultura-bayonne-30-mai'
+import { Route as DedicaceDevenezMediumVarennesRouteImport } from './routes/dedicace-devenez-medium-varennes'
+import { Route as EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRouteImport } from './routes/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+import { Route as ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRouteImport } from './routes/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+import { Route as FormezVousADistanceALhypnoseALefhRouteImport } from './routes/formez-vous-a-distance-a-lhypnose-a-lefh'
 import { Route as HistoireRouteImport } from './routes/histoire'
+import { Route as LesInscriptionsEnPsychopathologieSontOuvertesPour2023RouteImport } from './routes/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+import { Route as LesSecretsDuCiel2RouteImport } from './routes/les-secrets-du-ciel-2'
+import { Route as LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRouteImport } from './routes/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
 import { Route as LivresRouteImport } from './routes/livres'
 import { Route as MailsPrivesRouteImport } from './routes/mails-prives'
 import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
+import { Route as MesConferencesAuFestivalOnNeVousDemandePasDyCroireRouteImport } from './routes/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+import { Route as Mon1erLivreEstSortiRouteImport } from './routes/mon-1er-livre-est-sorti'
+import { Route as MooveAndChillTyrosse12SeptembreRouteImport } from './routes/moove-and-chill-tyrosse-12-septembre'
 import { Route as OutilsPratiquesRouteImport } from './routes/outils-pratiques'
+import { Route as OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRouteImport } from './routes/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
 import { Route as PageDExempleRouteImport } from './routes/page-d-exemple'
+import { Route as PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRouteImport } from './routes/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
 import { Route as PolitiqueDeConfidentialiteRouteImport } from './routes/politique-de-confidentialite'
 import { Route as PresseEtRencontresRouteImport } from './routes/presse-et-rencontres'
+import { Route as ProgrammeIneditGuerisonGenoKarmiqueRouteImport } from './routes/programme-inedit-guerison-geno-karmique'
+import { Route as ReouvertureAcademieDuSpirituel26MaiRouteImport } from './routes/reouverture-academie-du-spirituel-26-mai'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SortieDeDevenezMediumRouteImport } from './routes/sortie-de-devenez-medium'
+import { Route as SortieDeLaFormationFemininSacreEtSexualiteSacreeRouteImport } from './routes/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+import { Route as SortieDeMonLivrePetitDeclarationDamourALinvisibleRouteImport } from './routes/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+import { Route as SortieDuLivreRevelezVosPouvoirsDeChamanRouteImport } from './routes/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+import { Route as StageCoeurChamanDu17Au22Mai2026RouteImport } from './routes/stage-coeur-chaman-du-17-au-22-mai-2026'
+import { Route as StageDeTherapieIntensiveEnArdecheRouteImport } from './routes/stage-de-therapie-intensive-en-ardeche'
+import { Route as StageDeTherapieTranspersonnelleEdition2022RouteImport } from './routes/stage-de-therapie-transpersonnelle-edition-2022'
 import { Route as StagesRouteImport } from './routes/stages'
+import { Route as TropheeDesCreateursYoutubeRouteImport } from './routes/trophee-des-createurs-youtube'
 import { Route as VieAnterieureRouteImport } from './routes/vie-anterieure'
+import { Route as WeekEndSecretsDuCielPouillon2122NovembreRouteImport } from './routes/week-end-secrets-du-ciel-pouillon-21-22-novembre'
 import { Route as YoutubeRouteImport } from './routes/youtube'
+import { Route as ApplicationOracleRouteImport } from './routes/application.oracle'
+import { Route as ApplicationTestDePersonnaliteRouteImport } from './routes/application.test-de-personnalite'
+import { Route as ApplicationVieAnterieureRouteImport } from './routes/application.vie-anterieure'
 import { Route as BoutiqueSplatRouteImport } from './routes/boutique/$'
 import { Route as CommanderSplatRouteImport } from './routes/commander/$'
+import { Route as FormationsBlogRouteImport } from './routes/formations.blog'
+import { Route as FormationsEtAussiRouteImport } from './routes/formations.et-aussi'
+import { Route as FormationsNonClasseRouteImport } from './routes/formations.non-classe'
+import { Route as FormationsSeFormerRouteImport } from './routes/formations.se-former'
 import { Route as MonCompteSplatRouteImport } from './routes/mon-compte/$'
 import { Route as PanierSplatRouteImport } from './routes/panier/$'
+import { Route as FormationsActuIndexRouteImport } from './routes/formations.actu.index'
+import { Route as FormationsActuPage2RouteImport } from './routes/formations.actu.page.2'
+import { Route as FormationsActuPage3RouteImport } from './routes/formations.actu.page.3'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -59,6 +99,24 @@ const AppOracleRoute = AppOracleRouteImport.update({
   path: '/app-oracle',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AtelierExperienceThononLesBains27JuinRoute =
+  AtelierExperienceThononLesBains27JuinRouteImport.update({
+    id: '/atelier-experience-thonon-les-bains-27-juin',
+    path: '/atelier-experience-thonon-les-bains-27-juin',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute =
+  CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRouteImport.update({
+    id: '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne',
+    path: '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CertificationNghNationalGuildOfHypnotistsRoute =
+  CertificationNghNationalGuildOfHypnotistsRouteImport.update({
+    id: '/certification-ngh-national-guild-of-hypnotists',
+    path: '/certification-ngh-national-guild-of-hypnotists',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CertificationsRoute = CertificationsRouteImport.update({
   id: '/certifications',
   path: '/certifications',
@@ -69,10 +127,22 @@ const CoachingRoute = CoachingRouteImport.update({
   path: '/coaching',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CollaborationExceptionnelleAvecMentalWavesRoute =
+  CollaborationExceptionnelleAvecMentalWavesRouteImport.update({
+    id: '/collaboration-exceptionnelle-avec-mental-waves',
+    path: '/collaboration-exceptionnelle-avec-mental-waves',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ConditionsGeneralesDeVenteRoute =
   ConditionsGeneralesDeVenteRouteImport.update({
     id: '/conditions-generales-de-vente',
     path: '/conditions-generales-de-vente',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ConferenceExperienceThononLesBains26JuinRoute =
+  ConferenceExperienceThononLesBains26JuinRouteImport.update({
+    id: '/conference-experience-thonon-les-bains-26-juin',
+    path: '/conference-experience-thonon-les-bains-26-juin',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -80,11 +150,58 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DedicaceCulturaBayonne30MaiRoute =
+  DedicaceCulturaBayonne30MaiRouteImport.update({
+    id: '/dedicace-cultura-bayonne-30-mai',
+    path: '/dedicace-cultura-bayonne-30-mai',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DedicaceDevenezMediumVarennesRoute =
+  DedicaceDevenezMediumVarennesRouteImport.update({
+    id: '/dedicace-devenez-medium-varennes',
+    path: '/dedicace-devenez-medium-varennes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute =
+  EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRouteImport.update({
+    id: '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk',
+    path: '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute =
+  ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRouteImport.update({
+    id: '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda',
+    path: '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FormezVousADistanceALhypnoseALefhRoute =
+  FormezVousADistanceALhypnoseALefhRouteImport.update({
+    id: '/formez-vous-a-distance-a-lhypnose-a-lefh',
+    path: '/formez-vous-a-distance-a-lhypnose-a-lefh',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const HistoireRoute = HistoireRouteImport.update({
   id: '/histoire',
   path: '/histoire',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route =
+  LesInscriptionsEnPsychopathologieSontOuvertesPour2023RouteImport.update({
+    id: '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023',
+    path: '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LesSecretsDuCiel2Route = LesSecretsDuCiel2RouteImport.update({
+  id: '/les-secrets-du-ciel-2',
+  path: '/les-secrets-du-ciel-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute =
+  LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRouteImport.update({
+    id: '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk',
+    path: '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LivresRoute = LivresRouteImport.update({
   id: '/livres',
   path: '/livres',
@@ -100,16 +217,47 @@ const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
   path: '/mentions-legales',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute =
+  MesConferencesAuFestivalOnNeVousDemandePasDyCroireRouteImport.update({
+    id: '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire',
+    path: '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Mon1erLivreEstSortiRoute = Mon1erLivreEstSortiRouteImport.update({
+  id: '/mon-1er-livre-est-sorti',
+  path: '/mon-1er-livre-est-sorti',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MooveAndChillTyrosse12SeptembreRoute =
+  MooveAndChillTyrosse12SeptembreRouteImport.update({
+    id: '/moove-and-chill-tyrosse-12-septembre',
+    path: '/moove-and-chill-tyrosse-12-septembre',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const OutilsPratiquesRoute = OutilsPratiquesRouteImport.update({
   id: '/outils-pratiques',
   path: '/outils-pratiques',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute =
+  OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRouteImport.update(
+    {
+      id: '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels',
+      path: '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
 const PageDExempleRoute = PageDExempleRouteImport.update({
   id: '/page-d-exemple',
   path: '/page-d-exemple',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute =
+  PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRouteImport.update({
+    id: '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique',
+    path: '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PolitiqueDeConfidentialiteRoute =
   PolitiqueDeConfidentialiteRouteImport.update({
     id: '/politique-de-confidentialite',
@@ -121,21 +269,108 @@ const PresseEtRencontresRoute = PresseEtRencontresRouteImport.update({
   path: '/presse-et-rencontres',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProgrammeIneditGuerisonGenoKarmiqueRoute =
+  ProgrammeIneditGuerisonGenoKarmiqueRouteImport.update({
+    id: '/programme-inedit-guerison-geno-karmique',
+    path: '/programme-inedit-guerison-geno-karmique',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ReouvertureAcademieDuSpirituel26MaiRoute =
+  ReouvertureAcademieDuSpirituel26MaiRouteImport.update({
+    id: '/reouverture-academie-du-spirituel-26-mai',
+    path: '/reouverture-academie-du-spirituel-26-mai',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SortieDeDevenezMediumRoute = SortieDeDevenezMediumRouteImport.update({
+  id: '/sortie-de-devenez-medium',
+  path: '/sortie-de-devenez-medium',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute =
+  SortieDeLaFormationFemininSacreEtSexualiteSacreeRouteImport.update({
+    id: '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree',
+    path: '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute =
+  SortieDeMonLivrePetitDeclarationDamourALinvisibleRouteImport.update({
+    id: '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible',
+    path: '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SortieDuLivreRevelezVosPouvoirsDeChamanRoute =
+  SortieDuLivreRevelezVosPouvoirsDeChamanRouteImport.update({
+    id: '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman',
+    path: '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const StageCoeurChamanDu17Au22Mai2026Route =
+  StageCoeurChamanDu17Au22Mai2026RouteImport.update({
+    id: '/stage-coeur-chaman-du-17-au-22-mai-2026',
+    path: '/stage-coeur-chaman-du-17-au-22-mai-2026',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const StageDeTherapieIntensiveEnArdecheRoute =
+  StageDeTherapieIntensiveEnArdecheRouteImport.update({
+    id: '/stage-de-therapie-intensive-en-ardeche',
+    path: '/stage-de-therapie-intensive-en-ardeche',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const StageDeTherapieTranspersonnelleEdition2022Route =
+  StageDeTherapieTranspersonnelleEdition2022RouteImport.update({
+    id: '/stage-de-therapie-transpersonnelle-edition-2022',
+    path: '/stage-de-therapie-transpersonnelle-edition-2022',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const StagesRoute = StagesRouteImport.update({
   id: '/stages',
   path: '/stages',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TropheeDesCreateursYoutubeRoute =
+  TropheeDesCreateursYoutubeRouteImport.update({
+    id: '/trophee-des-createurs-youtube',
+    path: '/trophee-des-createurs-youtube',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const VieAnterieureRoute = VieAnterieureRouteImport.update({
   id: '/vie-anterieure',
   path: '/vie-anterieure',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WeekEndSecretsDuCielPouillon2122NovembreRoute =
+  WeekEndSecretsDuCielPouillon2122NovembreRouteImport.update({
+    id: '/week-end-secrets-du-ciel-pouillon-21-22-novembre',
+    path: '/week-end-secrets-du-ciel-pouillon-21-22-novembre',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const YoutubeRoute = YoutubeRouteImport.update({
   id: '/youtube',
   path: '/youtube',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApplicationOracleRoute = ApplicationOracleRouteImport.update({
+  id: '/application/oracle',
+  path: '/application/oracle',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplicationTestDePersonnaliteRoute =
+  ApplicationTestDePersonnaliteRouteImport.update({
+    id: '/application/test-de-personnalite',
+    path: '/application/test-de-personnalite',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApplicationVieAnterieureRoute =
+  ApplicationVieAnterieureRouteImport.update({
+    id: '/application/vie-anterieure',
+    path: '/application/vie-anterieure',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BoutiqueSplatRoute = BoutiqueSplatRouteImport.update({
   id: '/boutique/$',
   path: '/boutique/$',
@@ -144,6 +379,26 @@ const BoutiqueSplatRoute = BoutiqueSplatRouteImport.update({
 const CommanderSplatRoute = CommanderSplatRouteImport.update({
   id: '/commander/$',
   path: '/commander/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsBlogRoute = FormationsBlogRouteImport.update({
+  id: '/formations/blog',
+  path: '/formations/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsEtAussiRoute = FormationsEtAussiRouteImport.update({
+  id: '/formations/et-aussi',
+  path: '/formations/et-aussi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsNonClasseRoute = FormationsNonClasseRouteImport.update({
+  id: '/formations/non-classe',
+  path: '/formations/non-classe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsSeFormerRoute = FormationsSeFormerRouteImport.update({
+  id: '/formations/se-former',
+  path: '/formations/se-former',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MonCompteSplatRoute = MonCompteSplatRouteImport.update({
@@ -156,6 +411,21 @@ const PanierSplatRoute = PanierSplatRouteImport.update({
   path: '/panier/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FormationsActuIndexRoute = FormationsActuIndexRouteImport.update({
+  id: '/formations/actu/',
+  path: '/formations/actu/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsActuPage2Route = FormationsActuPage2RouteImport.update({
+  id: '/formations/actu/page/2',
+  path: '/formations/actu/page/2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsActuPage3Route = FormationsActuPage3RouteImport.update({
+  id: '/formations/actu/page/3',
+  path: '/formations/actu/page/3',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -163,25 +433,65 @@ export interface FileRoutesByFullPath {
   '/actu': typeof ActuRoute
   '/app-enneagramme-2': typeof AppEnneagramme2Route
   '/app-oracle': typeof AppOracleRoute
+  '/atelier-experience-thonon-les-bains-27-juin': typeof AtelierExperienceThononLesBains27JuinRoute
+  '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne': typeof CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute
+  '/certification-ngh-national-guild-of-hypnotists': typeof CertificationNghNationalGuildOfHypnotistsRoute
   '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/collaboration-exceptionnelle-avec-mental-waves': typeof CollaborationExceptionnelleAvecMentalWavesRoute
   '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/conference-experience-thonon-les-bains-26-juin': typeof ConferenceExperienceThononLesBains26JuinRoute
   '/contact': typeof ContactRoute
+  '/dedicace-cultura-bayonne-30-mai': typeof DedicaceCulturaBayonne30MaiRoute
+  '/dedicace-devenez-medium-varennes': typeof DedicaceDevenezMediumVarennesRoute
+  '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk': typeof EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute
+  '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda': typeof ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute
+  '/formez-vous-a-distance-a-lhypnose-a-lefh': typeof FormezVousADistanceALhypnoseALefhRoute
   '/histoire': typeof HistoireRoute
+  '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023': typeof LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route
+  '/les-secrets-du-ciel-2': typeof LesSecretsDuCiel2Route
+  '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk': typeof LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute
   '/livres': typeof LivresRoute
   '/mails-prives': typeof MailsPrivesRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
+  '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
+  '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
   '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
+  '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
+  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
+  '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
+  '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible': typeof SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute
+  '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman': typeof SortieDuLivreRevelezVosPouvoirsDeChamanRoute
+  '/stage-coeur-chaman-du-17-au-22-mai-2026': typeof StageCoeurChamanDu17Au22Mai2026Route
+  '/stage-de-therapie-intensive-en-ardeche': typeof StageDeTherapieIntensiveEnArdecheRoute
+  '/stage-de-therapie-transpersonnelle-edition-2022': typeof StageDeTherapieTranspersonnelleEdition2022Route
   '/stages': typeof StagesRoute
+  '/trophee-des-createurs-youtube': typeof TropheeDesCreateursYoutubeRoute
   '/vie-anterieure': typeof VieAnterieureRoute
+  '/week-end-secrets-du-ciel-pouillon-21-22-novembre': typeof WeekEndSecretsDuCielPouillon2122NovembreRoute
   '/youtube': typeof YoutubeRoute
+  '/application/oracle': typeof ApplicationOracleRoute
+  '/application/test-de-personnalite': typeof ApplicationTestDePersonnaliteRoute
+  '/application/vie-anterieure': typeof ApplicationVieAnterieureRoute
   '/boutique/$': typeof BoutiqueSplatRoute
   '/commander/$': typeof CommanderSplatRoute
+  '/formations/blog': typeof FormationsBlogRoute
+  '/formations/et-aussi': typeof FormationsEtAussiRoute
+  '/formations/non-classe': typeof FormationsNonClasseRoute
+  '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/formations/actu/': typeof FormationsActuIndexRoute
+  '/formations/actu/page/2': typeof FormationsActuPage2Route
+  '/formations/actu/page/3': typeof FormationsActuPage3Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -189,25 +499,65 @@ export interface FileRoutesByTo {
   '/actu': typeof ActuRoute
   '/app-enneagramme-2': typeof AppEnneagramme2Route
   '/app-oracle': typeof AppOracleRoute
+  '/atelier-experience-thonon-les-bains-27-juin': typeof AtelierExperienceThononLesBains27JuinRoute
+  '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne': typeof CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute
+  '/certification-ngh-national-guild-of-hypnotists': typeof CertificationNghNationalGuildOfHypnotistsRoute
   '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/collaboration-exceptionnelle-avec-mental-waves': typeof CollaborationExceptionnelleAvecMentalWavesRoute
   '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/conference-experience-thonon-les-bains-26-juin': typeof ConferenceExperienceThononLesBains26JuinRoute
   '/contact': typeof ContactRoute
+  '/dedicace-cultura-bayonne-30-mai': typeof DedicaceCulturaBayonne30MaiRoute
+  '/dedicace-devenez-medium-varennes': typeof DedicaceDevenezMediumVarennesRoute
+  '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk': typeof EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute
+  '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda': typeof ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute
+  '/formez-vous-a-distance-a-lhypnose-a-lefh': typeof FormezVousADistanceALhypnoseALefhRoute
   '/histoire': typeof HistoireRoute
+  '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023': typeof LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route
+  '/les-secrets-du-ciel-2': typeof LesSecretsDuCiel2Route
+  '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk': typeof LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute
   '/livres': typeof LivresRoute
   '/mails-prives': typeof MailsPrivesRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
+  '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
+  '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
   '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
+  '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
+  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
+  '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
+  '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible': typeof SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute
+  '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman': typeof SortieDuLivreRevelezVosPouvoirsDeChamanRoute
+  '/stage-coeur-chaman-du-17-au-22-mai-2026': typeof StageCoeurChamanDu17Au22Mai2026Route
+  '/stage-de-therapie-intensive-en-ardeche': typeof StageDeTherapieIntensiveEnArdecheRoute
+  '/stage-de-therapie-transpersonnelle-edition-2022': typeof StageDeTherapieTranspersonnelleEdition2022Route
   '/stages': typeof StagesRoute
+  '/trophee-des-createurs-youtube': typeof TropheeDesCreateursYoutubeRoute
   '/vie-anterieure': typeof VieAnterieureRoute
+  '/week-end-secrets-du-ciel-pouillon-21-22-novembre': typeof WeekEndSecretsDuCielPouillon2122NovembreRoute
   '/youtube': typeof YoutubeRoute
+  '/application/oracle': typeof ApplicationOracleRoute
+  '/application/test-de-personnalite': typeof ApplicationTestDePersonnaliteRoute
+  '/application/vie-anterieure': typeof ApplicationVieAnterieureRoute
   '/boutique/$': typeof BoutiqueSplatRoute
   '/commander/$': typeof CommanderSplatRoute
+  '/formations/blog': typeof FormationsBlogRoute
+  '/formations/et-aussi': typeof FormationsEtAussiRoute
+  '/formations/non-classe': typeof FormationsNonClasseRoute
+  '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/formations/actu': typeof FormationsActuIndexRoute
+  '/formations/actu/page/2': typeof FormationsActuPage2Route
+  '/formations/actu/page/3': typeof FormationsActuPage3Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -216,25 +566,65 @@ export interface FileRoutesById {
   '/actu': typeof ActuRoute
   '/app-enneagramme-2': typeof AppEnneagramme2Route
   '/app-oracle': typeof AppOracleRoute
+  '/atelier-experience-thonon-les-bains-27-juin': typeof AtelierExperienceThononLesBains27JuinRoute
+  '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne': typeof CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute
+  '/certification-ngh-national-guild-of-hypnotists': typeof CertificationNghNationalGuildOfHypnotistsRoute
   '/certifications': typeof CertificationsRoute
   '/coaching': typeof CoachingRoute
+  '/collaboration-exceptionnelle-avec-mental-waves': typeof CollaborationExceptionnelleAvecMentalWavesRoute
   '/conditions-generales-de-vente': typeof ConditionsGeneralesDeVenteRoute
+  '/conference-experience-thonon-les-bains-26-juin': typeof ConferenceExperienceThononLesBains26JuinRoute
   '/contact': typeof ContactRoute
+  '/dedicace-cultura-bayonne-30-mai': typeof DedicaceCulturaBayonne30MaiRoute
+  '/dedicace-devenez-medium-varennes': typeof DedicaceDevenezMediumVarennesRoute
+  '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk': typeof EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute
+  '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda': typeof ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute
+  '/formez-vous-a-distance-a-lhypnose-a-lefh': typeof FormezVousADistanceALhypnoseALefhRoute
   '/histoire': typeof HistoireRoute
+  '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023': typeof LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route
+  '/les-secrets-du-ciel-2': typeof LesSecretsDuCiel2Route
+  '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk': typeof LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute
   '/livres': typeof LivresRoute
   '/mails-prives': typeof MailsPrivesRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
+  '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
+  '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
   '/outils-pratiques': typeof OutilsPratiquesRoute
+  '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
+  '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
+  '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
+  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
+  '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
+  '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible': typeof SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute
+  '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman': typeof SortieDuLivreRevelezVosPouvoirsDeChamanRoute
+  '/stage-coeur-chaman-du-17-au-22-mai-2026': typeof StageCoeurChamanDu17Au22Mai2026Route
+  '/stage-de-therapie-intensive-en-ardeche': typeof StageDeTherapieIntensiveEnArdecheRoute
+  '/stage-de-therapie-transpersonnelle-edition-2022': typeof StageDeTherapieTranspersonnelleEdition2022Route
   '/stages': typeof StagesRoute
+  '/trophee-des-createurs-youtube': typeof TropheeDesCreateursYoutubeRoute
   '/vie-anterieure': typeof VieAnterieureRoute
+  '/week-end-secrets-du-ciel-pouillon-21-22-novembre': typeof WeekEndSecretsDuCielPouillon2122NovembreRoute
   '/youtube': typeof YoutubeRoute
+  '/application/oracle': typeof ApplicationOracleRoute
+  '/application/test-de-personnalite': typeof ApplicationTestDePersonnaliteRoute
+  '/application/vie-anterieure': typeof ApplicationVieAnterieureRoute
   '/boutique/$': typeof BoutiqueSplatRoute
   '/commander/$': typeof CommanderSplatRoute
+  '/formations/blog': typeof FormationsBlogRoute
+  '/formations/et-aussi': typeof FormationsEtAussiRoute
+  '/formations/non-classe': typeof FormationsNonClasseRoute
+  '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/formations/actu/': typeof FormationsActuIndexRoute
+  '/formations/actu/page/2': typeof FormationsActuPage2Route
+  '/formations/actu/page/3': typeof FormationsActuPage3Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -244,25 +634,65 @@ export interface FileRouteTypes {
     | '/actu'
     | '/app-enneagramme-2'
     | '/app-oracle'
+    | '/atelier-experience-thonon-les-bains-27-juin'
+    | '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+    | '/certification-ngh-national-guild-of-hypnotists'
     | '/certifications'
     | '/coaching'
+    | '/collaboration-exceptionnelle-avec-mental-waves'
     | '/conditions-generales-de-vente'
+    | '/conference-experience-thonon-les-bains-26-juin'
     | '/contact'
+    | '/dedicace-cultura-bayonne-30-mai'
+    | '/dedicace-devenez-medium-varennes'
+    | '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+    | '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+    | '/formez-vous-a-distance-a-lhypnose-a-lefh'
     | '/histoire'
+    | '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+    | '/les-secrets-du-ciel-2'
+    | '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
     | '/livres'
     | '/mails-prives'
     | '/mentions-legales'
+    | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+    | '/mon-1er-livre-est-sorti'
+    | '/moove-and-chill-tyrosse-12-septembre'
     | '/outils-pratiques'
+    | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
+    | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
+    | '/programme-inedit-guerison-geno-karmique'
+    | '/reouverture-academie-du-spirituel-26-mai'
+    | '/sitemap.xml'
+    | '/sortie-de-devenez-medium'
+    | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+    | '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+    | '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+    | '/stage-coeur-chaman-du-17-au-22-mai-2026'
+    | '/stage-de-therapie-intensive-en-ardeche'
+    | '/stage-de-therapie-transpersonnelle-edition-2022'
     | '/stages'
+    | '/trophee-des-createurs-youtube'
     | '/vie-anterieure'
+    | '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
     | '/youtube'
+    | '/application/oracle'
+    | '/application/test-de-personnalite'
+    | '/application/vie-anterieure'
     | '/boutique/$'
     | '/commander/$'
+    | '/formations/blog'
+    | '/formations/et-aussi'
+    | '/formations/non-classe'
+    | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/formations/actu/'
+    | '/formations/actu/page/2'
+    | '/formations/actu/page/3'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -270,25 +700,65 @@ export interface FileRouteTypes {
     | '/actu'
     | '/app-enneagramme-2'
     | '/app-oracle'
+    | '/atelier-experience-thonon-les-bains-27-juin'
+    | '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+    | '/certification-ngh-national-guild-of-hypnotists'
     | '/certifications'
     | '/coaching'
+    | '/collaboration-exceptionnelle-avec-mental-waves'
     | '/conditions-generales-de-vente'
+    | '/conference-experience-thonon-les-bains-26-juin'
     | '/contact'
+    | '/dedicace-cultura-bayonne-30-mai'
+    | '/dedicace-devenez-medium-varennes'
+    | '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+    | '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+    | '/formez-vous-a-distance-a-lhypnose-a-lefh'
     | '/histoire'
+    | '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+    | '/les-secrets-du-ciel-2'
+    | '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
     | '/livres'
     | '/mails-prives'
     | '/mentions-legales'
+    | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+    | '/mon-1er-livre-est-sorti'
+    | '/moove-and-chill-tyrosse-12-septembre'
     | '/outils-pratiques'
+    | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
+    | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
+    | '/programme-inedit-guerison-geno-karmique'
+    | '/reouverture-academie-du-spirituel-26-mai'
+    | '/sitemap.xml'
+    | '/sortie-de-devenez-medium'
+    | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+    | '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+    | '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+    | '/stage-coeur-chaman-du-17-au-22-mai-2026'
+    | '/stage-de-therapie-intensive-en-ardeche'
+    | '/stage-de-therapie-transpersonnelle-edition-2022'
     | '/stages'
+    | '/trophee-des-createurs-youtube'
     | '/vie-anterieure'
+    | '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
     | '/youtube'
+    | '/application/oracle'
+    | '/application/test-de-personnalite'
+    | '/application/vie-anterieure'
     | '/boutique/$'
     | '/commander/$'
+    | '/formations/blog'
+    | '/formations/et-aussi'
+    | '/formations/non-classe'
+    | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/formations/actu'
+    | '/formations/actu/page/2'
+    | '/formations/actu/page/3'
   id:
     | '__root__'
     | '/'
@@ -296,25 +766,65 @@ export interface FileRouteTypes {
     | '/actu'
     | '/app-enneagramme-2'
     | '/app-oracle'
+    | '/atelier-experience-thonon-les-bains-27-juin'
+    | '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+    | '/certification-ngh-national-guild-of-hypnotists'
     | '/certifications'
     | '/coaching'
+    | '/collaboration-exceptionnelle-avec-mental-waves'
     | '/conditions-generales-de-vente'
+    | '/conference-experience-thonon-les-bains-26-juin'
     | '/contact'
+    | '/dedicace-cultura-bayonne-30-mai'
+    | '/dedicace-devenez-medium-varennes'
+    | '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+    | '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+    | '/formez-vous-a-distance-a-lhypnose-a-lefh'
     | '/histoire'
+    | '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+    | '/les-secrets-du-ciel-2'
+    | '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
     | '/livres'
     | '/mails-prives'
     | '/mentions-legales'
+    | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+    | '/mon-1er-livre-est-sorti'
+    | '/moove-and-chill-tyrosse-12-septembre'
     | '/outils-pratiques'
+    | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
+    | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
+    | '/programme-inedit-guerison-geno-karmique'
+    | '/reouverture-academie-du-spirituel-26-mai'
+    | '/sitemap.xml'
+    | '/sortie-de-devenez-medium'
+    | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+    | '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+    | '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+    | '/stage-coeur-chaman-du-17-au-22-mai-2026'
+    | '/stage-de-therapie-intensive-en-ardeche'
+    | '/stage-de-therapie-transpersonnelle-edition-2022'
     | '/stages'
+    | '/trophee-des-createurs-youtube'
     | '/vie-anterieure'
+    | '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
     | '/youtube'
+    | '/application/oracle'
+    | '/application/test-de-personnalite'
+    | '/application/vie-anterieure'
     | '/boutique/$'
     | '/commander/$'
+    | '/formations/blog'
+    | '/formations/et-aussi'
+    | '/formations/non-classe'
+    | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/formations/actu/'
+    | '/formations/actu/page/2'
+    | '/formations/actu/page/3'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -323,25 +833,65 @@ export interface RootRouteChildren {
   ActuRoute: typeof ActuRoute
   AppEnneagramme2Route: typeof AppEnneagramme2Route
   AppOracleRoute: typeof AppOracleRoute
+  AtelierExperienceThononLesBains27JuinRoute: typeof AtelierExperienceThononLesBains27JuinRoute
+  CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute: typeof CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute
+  CertificationNghNationalGuildOfHypnotistsRoute: typeof CertificationNghNationalGuildOfHypnotistsRoute
   CertificationsRoute: typeof CertificationsRoute
   CoachingRoute: typeof CoachingRoute
+  CollaborationExceptionnelleAvecMentalWavesRoute: typeof CollaborationExceptionnelleAvecMentalWavesRoute
   ConditionsGeneralesDeVenteRoute: typeof ConditionsGeneralesDeVenteRoute
+  ConferenceExperienceThononLesBains26JuinRoute: typeof ConferenceExperienceThononLesBains26JuinRoute
   ContactRoute: typeof ContactRoute
+  DedicaceCulturaBayonne30MaiRoute: typeof DedicaceCulturaBayonne30MaiRoute
+  DedicaceDevenezMediumVarennesRoute: typeof DedicaceDevenezMediumVarennesRoute
+  EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute: typeof EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute
+  ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute: typeof ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute
+  FormezVousADistanceALhypnoseALefhRoute: typeof FormezVousADistanceALhypnoseALefhRoute
   HistoireRoute: typeof HistoireRoute
+  LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route: typeof LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route
+  LesSecretsDuCiel2Route: typeof LesSecretsDuCiel2Route
+  LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute: typeof LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute
   LivresRoute: typeof LivresRoute
   MailsPrivesRoute: typeof MailsPrivesRoute
   MentionsLegalesRoute: typeof MentionsLegalesRoute
+  MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute: typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
+  Mon1erLivreEstSortiRoute: typeof Mon1erLivreEstSortiRoute
+  MooveAndChillTyrosse12SeptembreRoute: typeof MooveAndChillTyrosse12SeptembreRoute
   OutilsPratiquesRoute: typeof OutilsPratiquesRoute
+  OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute: typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   PageDExempleRoute: typeof PageDExempleRoute
+  PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute: typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
   PolitiqueDeConfidentialiteRoute: typeof PolitiqueDeConfidentialiteRoute
   PresseEtRencontresRoute: typeof PresseEtRencontresRoute
+  ProgrammeIneditGuerisonGenoKarmiqueRoute: typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
+  ReouvertureAcademieDuSpirituel26MaiRoute: typeof ReouvertureAcademieDuSpirituel26MaiRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SortieDeDevenezMediumRoute: typeof SortieDeDevenezMediumRoute
+  SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute: typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
+  SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute: typeof SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute
+  SortieDuLivreRevelezVosPouvoirsDeChamanRoute: typeof SortieDuLivreRevelezVosPouvoirsDeChamanRoute
+  StageCoeurChamanDu17Au22Mai2026Route: typeof StageCoeurChamanDu17Au22Mai2026Route
+  StageDeTherapieIntensiveEnArdecheRoute: typeof StageDeTherapieIntensiveEnArdecheRoute
+  StageDeTherapieTranspersonnelleEdition2022Route: typeof StageDeTherapieTranspersonnelleEdition2022Route
   StagesRoute: typeof StagesRoute
+  TropheeDesCreateursYoutubeRoute: typeof TropheeDesCreateursYoutubeRoute
   VieAnterieureRoute: typeof VieAnterieureRoute
+  WeekEndSecretsDuCielPouillon2122NovembreRoute: typeof WeekEndSecretsDuCielPouillon2122NovembreRoute
   YoutubeRoute: typeof YoutubeRoute
+  ApplicationOracleRoute: typeof ApplicationOracleRoute
+  ApplicationTestDePersonnaliteRoute: typeof ApplicationTestDePersonnaliteRoute
+  ApplicationVieAnterieureRoute: typeof ApplicationVieAnterieureRoute
   BoutiqueSplatRoute: typeof BoutiqueSplatRoute
   CommanderSplatRoute: typeof CommanderSplatRoute
+  FormationsBlogRoute: typeof FormationsBlogRoute
+  FormationsEtAussiRoute: typeof FormationsEtAussiRoute
+  FormationsNonClasseRoute: typeof FormationsNonClasseRoute
+  FormationsSeFormerRoute: typeof FormationsSeFormerRoute
   MonCompteSplatRoute: typeof MonCompteSplatRoute
   PanierSplatRoute: typeof PanierSplatRoute
+  FormationsActuIndexRoute: typeof FormationsActuIndexRoute
+  FormationsActuPage2Route: typeof FormationsActuPage2Route
+  FormationsActuPage3Route: typeof FormationsActuPage3Route
 }
 
 declare module '@tanstack/react-router' {
@@ -381,6 +931,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppOracleRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/atelier-experience-thonon-les-bains-27-juin': {
+      id: '/atelier-experience-thonon-les-bains-27-juin'
+      path: '/atelier-experience-thonon-les-bains-27-juin'
+      fullPath: '/atelier-experience-thonon-les-bains-27-juin'
+      preLoaderRoute: typeof AtelierExperienceThononLesBains27JuinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne': {
+      id: '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+      path: '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+      fullPath: '/ceremonie-de-remise-des-diplomes-hypnose-ericksonienne'
+      preLoaderRoute: typeof CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certification-ngh-national-guild-of-hypnotists': {
+      id: '/certification-ngh-national-guild-of-hypnotists'
+      path: '/certification-ngh-national-guild-of-hypnotists'
+      fullPath: '/certification-ngh-national-guild-of-hypnotists'
+      preLoaderRoute: typeof CertificationNghNationalGuildOfHypnotistsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/certifications': {
       id: '/certifications'
       path: '/certifications'
@@ -395,11 +966,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CoachingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/collaboration-exceptionnelle-avec-mental-waves': {
+      id: '/collaboration-exceptionnelle-avec-mental-waves'
+      path: '/collaboration-exceptionnelle-avec-mental-waves'
+      fullPath: '/collaboration-exceptionnelle-avec-mental-waves'
+      preLoaderRoute: typeof CollaborationExceptionnelleAvecMentalWavesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/conditions-generales-de-vente': {
       id: '/conditions-generales-de-vente'
       path: '/conditions-generales-de-vente'
       fullPath: '/conditions-generales-de-vente'
       preLoaderRoute: typeof ConditionsGeneralesDeVenteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conference-experience-thonon-les-bains-26-juin': {
+      id: '/conference-experience-thonon-les-bains-26-juin'
+      path: '/conference-experience-thonon-les-bains-26-juin'
+      fullPath: '/conference-experience-thonon-les-bains-26-juin'
+      preLoaderRoute: typeof ConferenceExperienceThononLesBains26JuinRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -409,11 +994,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dedicace-cultura-bayonne-30-mai': {
+      id: '/dedicace-cultura-bayonne-30-mai'
+      path: '/dedicace-cultura-bayonne-30-mai'
+      fullPath: '/dedicace-cultura-bayonne-30-mai'
+      preLoaderRoute: typeof DedicaceCulturaBayonne30MaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dedicace-devenez-medium-varennes': {
+      id: '/dedicace-devenez-medium-varennes'
+      path: '/dedicace-devenez-medium-varennes'
+      fullPath: '/dedicace-devenez-medium-varennes'
+      preLoaderRoute: typeof DedicaceDevenezMediumVarennesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk': {
+      id: '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+      path: '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+      fullPath: '/en-toute-intimite-dans-lemission-de-marc-leval-sur-abc-talk'
+      preLoaderRoute: typeof EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda': {
+      id: '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+      path: '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+      fullPath: '/exclusif-je-vous-donne-rendez-vous-en-une-du-prochain-be-booda'
+      preLoaderRoute: typeof ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formez-vous-a-distance-a-lhypnose-a-lefh': {
+      id: '/formez-vous-a-distance-a-lhypnose-a-lefh'
+      path: '/formez-vous-a-distance-a-lhypnose-a-lefh'
+      fullPath: '/formez-vous-a-distance-a-lhypnose-a-lefh'
+      preLoaderRoute: typeof FormezVousADistanceALhypnoseALefhRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/histoire': {
       id: '/histoire'
       path: '/histoire'
       fullPath: '/histoire'
       preLoaderRoute: typeof HistoireRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023': {
+      id: '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+      path: '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+      fullPath: '/les-inscriptions-en-psychopathologie-sont-ouvertes-pour-2023'
+      preLoaderRoute: typeof LesInscriptionsEnPsychopathologieSontOuvertesPour2023RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/les-secrets-du-ciel-2': {
+      id: '/les-secrets-du-ciel-2'
+      path: '/les-secrets-du-ciel-2'
+      fullPath: '/les-secrets-du-ciel-2'
+      preLoaderRoute: typeof LesSecretsDuCiel2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk': {
+      id: '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
+      path: '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
+      fullPath: '/lhypnose-regressive-au-cinema-tournee-avec-abc-talk'
+      preLoaderRoute: typeof LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/livres': {
@@ -437,6 +1078,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MentionsLegalesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': {
+      id: '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+      path: '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+      fullPath: '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
+      preLoaderRoute: typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mon-1er-livre-est-sorti': {
+      id: '/mon-1er-livre-est-sorti'
+      path: '/mon-1er-livre-est-sorti'
+      fullPath: '/mon-1er-livre-est-sorti'
+      preLoaderRoute: typeof Mon1erLivreEstSortiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/moove-and-chill-tyrosse-12-septembre': {
+      id: '/moove-and-chill-tyrosse-12-septembre'
+      path: '/moove-and-chill-tyrosse-12-septembre'
+      fullPath: '/moove-and-chill-tyrosse-12-septembre'
+      preLoaderRoute: typeof MooveAndChillTyrosse12SeptembreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/outils-pratiques': {
       id: '/outils-pratiques'
       path: '/outils-pratiques'
@@ -444,11 +1106,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OutilsPratiquesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': {
+      id: '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
+      path: '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
+      fullPath: '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
+      preLoaderRoute: typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/page-d-exemple': {
       id: '/page-d-exemple'
       path: '/page-d-exemple'
       fullPath: '/page-d-exemple'
       preLoaderRoute: typeof PageDExempleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': {
+      id: '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
+      path: '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
+      fullPath: '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
+      preLoaderRoute: typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/politique-de-confidentialite': {
@@ -465,11 +1141,88 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PresseEtRencontresRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/programme-inedit-guerison-geno-karmique': {
+      id: '/programme-inedit-guerison-geno-karmique'
+      path: '/programme-inedit-guerison-geno-karmique'
+      fullPath: '/programme-inedit-guerison-geno-karmique'
+      preLoaderRoute: typeof ProgrammeIneditGuerisonGenoKarmiqueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reouverture-academie-du-spirituel-26-mai': {
+      id: '/reouverture-academie-du-spirituel-26-mai'
+      path: '/reouverture-academie-du-spirituel-26-mai'
+      fullPath: '/reouverture-academie-du-spirituel-26-mai'
+      preLoaderRoute: typeof ReouvertureAcademieDuSpirituel26MaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sortie-de-devenez-medium': {
+      id: '/sortie-de-devenez-medium'
+      path: '/sortie-de-devenez-medium'
+      fullPath: '/sortie-de-devenez-medium'
+      preLoaderRoute: typeof SortieDeDevenezMediumRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': {
+      id: '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+      path: '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+      fullPath: '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
+      preLoaderRoute: typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible': {
+      id: '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+      path: '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+      fullPath: '/sortie-de-mon-livre-petit-declaration-damour-a-linvisible'
+      preLoaderRoute: typeof SortieDeMonLivrePetitDeclarationDamourALinvisibleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman': {
+      id: '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+      path: '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+      fullPath: '/sortie-du-livre-revelez-vos-pouvoirs-de-chaman'
+      preLoaderRoute: typeof SortieDuLivreRevelezVosPouvoirsDeChamanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stage-coeur-chaman-du-17-au-22-mai-2026': {
+      id: '/stage-coeur-chaman-du-17-au-22-mai-2026'
+      path: '/stage-coeur-chaman-du-17-au-22-mai-2026'
+      fullPath: '/stage-coeur-chaman-du-17-au-22-mai-2026'
+      preLoaderRoute: typeof StageCoeurChamanDu17Au22Mai2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stage-de-therapie-intensive-en-ardeche': {
+      id: '/stage-de-therapie-intensive-en-ardeche'
+      path: '/stage-de-therapie-intensive-en-ardeche'
+      fullPath: '/stage-de-therapie-intensive-en-ardeche'
+      preLoaderRoute: typeof StageDeTherapieIntensiveEnArdecheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stage-de-therapie-transpersonnelle-edition-2022': {
+      id: '/stage-de-therapie-transpersonnelle-edition-2022'
+      path: '/stage-de-therapie-transpersonnelle-edition-2022'
+      fullPath: '/stage-de-therapie-transpersonnelle-edition-2022'
+      preLoaderRoute: typeof StageDeTherapieTranspersonnelleEdition2022RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/stages': {
       id: '/stages'
       path: '/stages'
       fullPath: '/stages'
       preLoaderRoute: typeof StagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trophee-des-createurs-youtube': {
+      id: '/trophee-des-createurs-youtube'
+      path: '/trophee-des-createurs-youtube'
+      fullPath: '/trophee-des-createurs-youtube'
+      preLoaderRoute: typeof TropheeDesCreateursYoutubeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/vie-anterieure': {
@@ -479,11 +1232,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VieAnterieureRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/week-end-secrets-du-ciel-pouillon-21-22-novembre': {
+      id: '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
+      path: '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
+      fullPath: '/week-end-secrets-du-ciel-pouillon-21-22-novembre'
+      preLoaderRoute: typeof WeekEndSecretsDuCielPouillon2122NovembreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/youtube': {
       id: '/youtube'
       path: '/youtube'
       fullPath: '/youtube'
       preLoaderRoute: typeof YoutubeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/oracle': {
+      id: '/application/oracle'
+      path: '/application/oracle'
+      fullPath: '/application/oracle'
+      preLoaderRoute: typeof ApplicationOracleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/test-de-personnalite': {
+      id: '/application/test-de-personnalite'
+      path: '/application/test-de-personnalite'
+      fullPath: '/application/test-de-personnalite'
+      preLoaderRoute: typeof ApplicationTestDePersonnaliteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/vie-anterieure': {
+      id: '/application/vie-anterieure'
+      path: '/application/vie-anterieure'
+      fullPath: '/application/vie-anterieure'
+      preLoaderRoute: typeof ApplicationVieAnterieureRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/boutique/$': {
@@ -500,6 +1281,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CommanderSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/formations/blog': {
+      id: '/formations/blog'
+      path: '/formations/blog'
+      fullPath: '/formations/blog'
+      preLoaderRoute: typeof FormationsBlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations/et-aussi': {
+      id: '/formations/et-aussi'
+      path: '/formations/et-aussi'
+      fullPath: '/formations/et-aussi'
+      preLoaderRoute: typeof FormationsEtAussiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations/non-classe': {
+      id: '/formations/non-classe'
+      path: '/formations/non-classe'
+      fullPath: '/formations/non-classe'
+      preLoaderRoute: typeof FormationsNonClasseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations/se-former': {
+      id: '/formations/se-former'
+      path: '/formations/se-former'
+      fullPath: '/formations/se-former'
+      preLoaderRoute: typeof FormationsSeFormerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mon-compte/$': {
       id: '/mon-compte/$'
       path: '/mon-compte/$'
@@ -514,6 +1323,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PanierSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/formations/actu/': {
+      id: '/formations/actu/'
+      path: '/formations/actu'
+      fullPath: '/formations/actu/'
+      preLoaderRoute: typeof FormationsActuIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations/actu/page/2': {
+      id: '/formations/actu/page/2'
+      path: '/formations/actu/page/2'
+      fullPath: '/formations/actu/page/2'
+      preLoaderRoute: typeof FormationsActuPage2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations/actu/page/3': {
+      id: '/formations/actu/page/3'
+      path: '/formations/actu/page/3'
+      fullPath: '/formations/actu/page/3'
+      preLoaderRoute: typeof FormationsActuPage3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -523,25 +1353,86 @@ const rootRouteChildren: RootRouteChildren = {
   ActuRoute: ActuRoute,
   AppEnneagramme2Route: AppEnneagramme2Route,
   AppOracleRoute: AppOracleRoute,
+  AtelierExperienceThononLesBains27JuinRoute:
+    AtelierExperienceThononLesBains27JuinRoute,
+  CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute:
+    CeremonieDeRemiseDesDiplomesHypnoseEricksonienneRoute,
+  CertificationNghNationalGuildOfHypnotistsRoute:
+    CertificationNghNationalGuildOfHypnotistsRoute,
   CertificationsRoute: CertificationsRoute,
   CoachingRoute: CoachingRoute,
+  CollaborationExceptionnelleAvecMentalWavesRoute:
+    CollaborationExceptionnelleAvecMentalWavesRoute,
   ConditionsGeneralesDeVenteRoute: ConditionsGeneralesDeVenteRoute,
+  ConferenceExperienceThononLesBains26JuinRoute:
+    ConferenceExperienceThononLesBains26JuinRoute,
   ContactRoute: ContactRoute,
+  DedicaceCulturaBayonne30MaiRoute: DedicaceCulturaBayonne30MaiRoute,
+  DedicaceDevenezMediumVarennesRoute: DedicaceDevenezMediumVarennesRoute,
+  EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute:
+    EnTouteIntimiteDansLemissionDeMarcLevalSurAbcTalkRoute,
+  ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute:
+    ExclusifJeVousDonneRendezVousEnUneDuProchainBeBoodaRoute,
+  FormezVousADistanceALhypnoseALefhRoute:
+    FormezVousADistanceALhypnoseALefhRoute,
   HistoireRoute: HistoireRoute,
+  LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route:
+    LesInscriptionsEnPsychopathologieSontOuvertesPour2023Route,
+  LesSecretsDuCiel2Route: LesSecretsDuCiel2Route,
+  LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute:
+    LhypnoseRegressiveAuCinemaTourneeAvecAbcTalkRoute,
   LivresRoute: LivresRoute,
   MailsPrivesRoute: MailsPrivesRoute,
   MentionsLegalesRoute: MentionsLegalesRoute,
+  MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute:
+    MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute,
+  Mon1erLivreEstSortiRoute: Mon1erLivreEstSortiRoute,
+  MooveAndChillTyrosse12SeptembreRoute: MooveAndChillTyrosse12SeptembreRoute,
   OutilsPratiquesRoute: OutilsPratiquesRoute,
+  OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute:
+    OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute,
   PageDExempleRoute: PageDExempleRoute,
+  PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute:
+    PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute,
   PolitiqueDeConfidentialiteRoute: PolitiqueDeConfidentialiteRoute,
   PresseEtRencontresRoute: PresseEtRencontresRoute,
+  ProgrammeIneditGuerisonGenoKarmiqueRoute:
+    ProgrammeIneditGuerisonGenoKarmiqueRoute,
+  ReouvertureAcademieDuSpirituel26MaiRoute:
+    ReouvertureAcademieDuSpirituel26MaiRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SortieDeDevenezMediumRoute: SortieDeDevenezMediumRoute,
+  SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute:
+    SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute,
+  SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute:
+    SortieDeMonLivrePetitDeclarationDamourALinvisibleRoute,
+  SortieDuLivreRevelezVosPouvoirsDeChamanRoute:
+    SortieDuLivreRevelezVosPouvoirsDeChamanRoute,
+  StageCoeurChamanDu17Au22Mai2026Route: StageCoeurChamanDu17Au22Mai2026Route,
+  StageDeTherapieIntensiveEnArdecheRoute:
+    StageDeTherapieIntensiveEnArdecheRoute,
+  StageDeTherapieTranspersonnelleEdition2022Route:
+    StageDeTherapieTranspersonnelleEdition2022Route,
   StagesRoute: StagesRoute,
+  TropheeDesCreateursYoutubeRoute: TropheeDesCreateursYoutubeRoute,
   VieAnterieureRoute: VieAnterieureRoute,
+  WeekEndSecretsDuCielPouillon2122NovembreRoute:
+    WeekEndSecretsDuCielPouillon2122NovembreRoute,
   YoutubeRoute: YoutubeRoute,
+  ApplicationOracleRoute: ApplicationOracleRoute,
+  ApplicationTestDePersonnaliteRoute: ApplicationTestDePersonnaliteRoute,
+  ApplicationVieAnterieureRoute: ApplicationVieAnterieureRoute,
   BoutiqueSplatRoute: BoutiqueSplatRoute,
   CommanderSplatRoute: CommanderSplatRoute,
+  FormationsBlogRoute: FormationsBlogRoute,
+  FormationsEtAussiRoute: FormationsEtAussiRoute,
+  FormationsNonClasseRoute: FormationsNonClasseRoute,
+  FormationsSeFormerRoute: FormationsSeFormerRoute,
   MonCompteSplatRoute: MonCompteSplatRoute,
   PanierSplatRoute: PanierSplatRoute,
+  FormationsActuIndexRoute: FormationsActuIndexRoute,
+  FormationsActuPage2Route: FormationsActuPage2Route,
+  FormationsActuPage3Route: FormationsActuPage3Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

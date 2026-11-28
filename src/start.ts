@@ -17,6 +17,32 @@ const errorMiddleware = createMiddleware().server(async ({ next }) => {
   }
 });
 
+// Adresses sans barre finale : redirection permanente (301) en une seule étape, comme WordPress.
+const trailingSlashMiddleware = createMiddleware().server(async ({ next, request }) => {
+  if (request.method === "GET" || request.method === "HEAD") {
+    const url = new URL(request.url);
+    const p = url.pathname;
+    // Anciennes adresses (boutique, doublons) : directement vers l'accueil, sans étape intermédiaire.
+    if (/^\/(boutique|panier|commander|mon-compte|accueil|page-d-exemple)(\/.*)?$/.test(p)) {
+      return new Response(null, { status: 301, headers: { Location: "/" } });
+    }
+    // Redirections vers d'autres sites, reprises de l'original (301).
+    const external: Record<string, string> = {
+      "/formations-en-ligne/": "https://formations-fredericbarbey.com/",
+      "/guides-spirituels/": "https://formation-elearning.com/communiquer-avec-les-guides-77/",
+      "/therapeute-a-succes-la-methode/": "https://formation-elearning.com/therapeute-a-succes/",
+      "/therapeute-a-succes-la-methode-fb/": "https://formation-elearning.com/therapeute-a-succes-pub/",
+    };
+    const target = external[p.endsWith("/") ? p : p + "/"];
+    if (target) return new Response(null, { status: 301, headers: { Location: target } });
+    const last = p.slice(p.lastIndexOf("/") + 1);
+    if (p !== "/" && !p.endsWith("/") && !last.includes(".") && !p.startsWith("/_") && !p.startsWith("/api/")) {
+      return new Response(null, { status: 301, headers: { Location: p + "/" + url.search } });
+    }
+  }
+  return next();
+});
+
 // Start installs this automatically when src/start.ts is absent; defining the
 // file opts out, so re-add it explicitly to keep server functions protected
 // from cross-site requests.
@@ -31,5 +57,5 @@ const csrfMiddleware = createCsrfMiddleware({
 // user-managed Supabase project is connected, no middleware here sets Authorization, and the
 // project did not intentionally replace it.
 export const startInstance = createStart(() => ({
-  requestMiddleware: [errorMiddleware, csrfMiddleware],
+  requestMiddleware: [errorMiddleware, csrfMiddleware, trailingSlashMiddleware],
 }));

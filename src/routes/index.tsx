@@ -1,10 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import html from "@/content/home.html?raw";
 import { HtmlContent } from "@/components/site/HtmlContent";
-import { BrevoPopup } from "@/components/site/BrevoPopup";
+// Fenêtre Brevo (src/components/site/BrevoPopup.tsx) désactivée : le formulaire n'existe plus chez Brevo.
+// Pour la remettre : nouvelle adresse dans BREVO_FORM_URL (config/site.ts), puis réimporter et ajouter <BrevoPopup /> ici.
 import { SITE_TITLE, pageHead } from "@/config/site";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () =>
     pageHead(
       SITE_TITLE,
@@ -18,7 +20,6 @@ function Index() {
   return (
     <>
       <HtmlContent html={html} />
-      <BrevoPopup />
     </>
   );
 }

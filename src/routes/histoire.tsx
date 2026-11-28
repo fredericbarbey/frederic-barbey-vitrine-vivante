@@ -5,6 +5,7 @@ import { InternalNav } from "@/components/site/InternalNav";
 import { pageHead } from "@/config/site";
 
 export const Route = createFileRoute("/histoire")({
+  staticData: { sitemap: true },
   head: () =>
     pageHead(
       "À propos de Frédéric Barbey : parcours et certifications",

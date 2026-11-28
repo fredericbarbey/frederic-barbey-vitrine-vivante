@@ -40,3 +40,6 @@ use the editor.
 - Forms marked data-fb-nosend are blocked by the root submit handler (contact form until a recipient is chosen).
 - Old shop URLs (/boutique, /panier, /commander, /mon-compte and sub-paths) redirect to / via splat routes.
 - Georgia headings get a local("Georgia") then Gelasio @font-face in src/styles.css so devices without Georgia render like the original.
+- Lot-3 articles and category pages are generated from the original HTML the same way as lot 2; Elementor single-post template post-4352.css stays inline in each article file.
+- Server redirects (old shop paths, duplicates, external 301s, missing trailing slash) live in src/start.ts request middleware so crawlers get a single real 301.
+- Sitemap is router-derived (src/lib/sitemap.ts); every route sets staticData.sitemap, matching the pages listed in the original sitemap minus redirects.

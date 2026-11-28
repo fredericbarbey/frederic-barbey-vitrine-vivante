@@ -5,6 +5,7 @@ import { InternalNav } from "@/components/site/InternalNav";
 import { pageHead } from "@/config/site";
 
 export const Route = createFileRoute("/app-oracle")({
+  staticData: { sitemap: true },
   head: () => pageHead("App Oracle - Frédéric Barbey", "", "/app-oracle/"),
   component: Page,
 });

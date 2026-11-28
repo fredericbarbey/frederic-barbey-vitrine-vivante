@@ -4,5 +4,5 @@
 - [x] Lot 2 : 15 pages + redirections /accueil/ et /page-d-exemple/
 - [x] Boutique : redirections vers / et vérification des liens
 - [ ] Formulaire contact : brancher l'envoi, attend le destinataire choisi par le COO
-- [ ] Formulaire Brevo de l'accueil : le formulaire n'existe plus chez Brevo (404), attend une nouvelle adresse
-- [ ] Lot 3 : les 29 articles d'actualité, attend la liste
+- [ ] Formulaire Brevo : fenêtre désactivée, attend une nouvelle adresse (BREVO_FORM_URL)
+- [x] Lot 3 : 29 articles, catégories, pages application, redirections, sitemap
