@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Copied WordPress pages live as raw HTML in src/content/*.html, rendered with HtmlContent; keep them verbatim (fidelity to fredericbarbey.com is the goal).
+- Original site CSS is kept verbatim in src/fb-site.css; page-specific CSS stays inline inside each content file.
+- Site name and identity phrase live only in src/config/site.ts.
+- Router uses trailingSlash "always" to match the original URLs.
+- A root click handler turns internal <a href="/..."> into client navigation.
