@@ -10,3 +10,5 @@
 - [ ] Lot 4 : activation des codes sur les deux domaines autorisés uniquement ; attend choix de consentement et vérification des restrictions Meta concernant les données sensibles
 
 - [x] Remplacer les lettres privées par les lettres du jeudi et rediriger l’ancienne adresse
+
+- [x] Vérifier les 57 adresses prévues dans les lots : aucune page ni contenu manquant, toutes répondent dans l’aperçu ; l’ancien formulaire redirige vers les lettres du jeudi
