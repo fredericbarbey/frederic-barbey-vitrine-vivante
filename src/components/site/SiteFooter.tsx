@@ -24,7 +24,7 @@ export function SiteFooter() {
         <a href="/politique-de-confidentialite/">Politique de confidentialité</a>
         <a href="/conditions-generales-de-vente/">Conditions Générales de Vente</a>
         <a href="/mentions-legales/">Mentions Légales</a>
-        <span>Conception : Damien Charles © 2027</span>
+        <span>Conception : Damien Charles © 2026</span>
       </div>
     </footer>
   );

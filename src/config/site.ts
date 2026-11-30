@@ -2,7 +2,7 @@
 export const SITE_NAME = "Frédéric Barbey";
 export const SITE_IDENTITY = "Éveiller les consciences, partager le savoir et accompagner chacun vers sa propre lumière.";
 export const SITE_TITLE = `${SITE_NAME} | ${SITE_IDENTITY}`;
-export const SITE_FOOTER_INTRO = `${SITE_IDENTITY} Livres, stages et séances de Résonance Coactive.`;
+export const SITE_FOOTER_INTRO = `${SITE_IDENTITY} Livres, stages et séances individuelles.`;
 export const THURSDAY_LETTERS_URL = "https://espace.formation-elearning.com/lettre-du-jeudi/";
 // Destination du lien « L'école », dans les menus et le pied de page.
 export const SCHOOL_URL = "https://formations-fredericbarbey.com/";
@@ -16,6 +16,7 @@ export const MOBILE_MENU = [
   { label: "Livres", href: "/livres/" },
   { label: "Les lettres du jeudi", href: THURSDAY_LETTERS_URL },
   { label: "À propos", href: "/histoire/" },
+  { label: "Réserver", href: "/coaching/#reserver" },
 ] as const;
 
 // Menu de bureau des pages intérieures, tel qu'affiché sur le site d'origine.
@@ -25,6 +26,7 @@ export const INTERNAL_MENU = [
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
   { label: "À propos", href: "/histoire/" },
+  { label: "Réserver", href: "/coaching/#reserver" },
 ] as const;
 
 export const ITIAKI_URL = "https://rdv.itiaki.com/frederic-barbey";

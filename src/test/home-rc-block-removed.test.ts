@@ -14,7 +14,7 @@ describe("Bloc Résonance Coactive retiré de l'accueil", () => {
 
   it("garde la fenêtre de réservation plus bas", () => {
     expect(HOME_HTML).toContain('class="fb-home-booking"');
-    expect(HOME_HTML).toContain("Séance de Résonance Coactive®");
+    expect(HOME_HTML).toContain("Séance individuelle");
     expect(HOME_HTML).toContain("https://rdv.itiaki.com/frederic-barbey");
   });
 
