@@ -12,7 +12,6 @@ export const MOBILE_MENU = [
   { label: "Stages", href: "/stages/" },
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
-  { label: "Outils pratiques", href: "/outils-pratiques/" },
   { label: "Les lettres du jeudi", href: THURSDAY_LETTERS_URL },
   { label: "À propos", href: "/histoire/" },
 ] as const;
@@ -23,7 +22,6 @@ export const INTERNAL_MENU = [
   { label: "Stages", href: "/stages/" },
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
-  { label: "Outils pratiques", href: "/outils-pratiques/" },
   { label: "À propos", href: "/histoire/" },
 ] as const;
 

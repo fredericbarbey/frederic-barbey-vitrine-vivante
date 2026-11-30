@@ -9,7 +9,6 @@ export function SiteFooter() {
           <a href="/histoire/">À propos</a>
           <a href="/stages/">Stages</a>
           <a href="/livres/">Livres &amp; oracles</a>
-          <a href="/outils-pratiques/">Outils pratiques</a>
         </nav>
         <nav className="fb-global-footer-2026__links" aria-label="Écosystème du pied de page">
           <a href="/actu/">Actualités</a>

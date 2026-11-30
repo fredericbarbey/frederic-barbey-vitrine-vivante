@@ -23,8 +23,8 @@ const trailingSlashMiddleware = createMiddleware().server(async ({ next, request
   if (request.method === "GET" || request.method === "HEAD") {
     const url = new URL(request.url);
     const p = url.pathname;
-    // Anciennes adresses (boutique, doublons) : directement vers l'accueil, sans étape intermédiaire.
-    if (/^\/(boutique|panier|commander|mon-compte|accueil|page-d-exemple)(\/.*)?$/.test(p)) {
+    // Anciennes adresses (boutique, doublons, outils pratiques retirés) : directement vers l'accueil, sans étape intermédiaire.
+    if (/^\/(boutique|panier|commander|mon-compte|accueil|page-d-exemple|outils-pratiques)(\/.*)?$/.test(p)) {
       return new Response(null, { status: 301, headers: { Location: "/" } });
     }
     // Redirections vers d'autres sites, reprises de l'original (301).

@@ -12,3 +12,4 @@
 - [x] Remplacer les lettres privées par les lettres du jeudi et rediriger l’ancienne adresse
 
 - [x] Vérifier les 57 adresses prévues dans les lots : aucune page ni contenu manquant, toutes répondent dans l’aperçu ; l’ancien formulaire redirige vers les lettres du jeudi
+- [x] Supprimer les outils pratiques : page retirée des deux menus et du pied de page, ancienne adresse renvoyant vers l’accueil
