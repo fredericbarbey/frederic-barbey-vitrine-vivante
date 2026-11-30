@@ -16,6 +16,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SITE_IDENTITY, SITE_NAME, SITE_TITLE } from "../config/site";
 import { MobileMenu } from "../components/site/MobileMenu";
 import { SiteFooter } from "../components/site/SiteFooter";
+import { submitContactForm } from "../lib/contact-form";
 
 function NotFoundComponent() {
   return (
@@ -132,9 +133,16 @@ function RootComponent() {
       e.preventDefault();
       router.history.push(href);
     };
-    // Formulaires sans envoi branché (ex. contact) : rien ne part.
     const onSubmit = (e: SubmitEvent) => {
-      if ((e.target as HTMLElement | null)?.closest("form[data-fb-nosend]")) e.preventDefault();
+      const form = (e.target as HTMLElement | null)?.closest("form");
+      if (form?.matches("[data-fb-nosend]")) {
+        e.preventDefault();
+        return;
+      }
+      if (form instanceof HTMLFormElement && form.matches("[data-fb-contact]")) {
+        e.preventDefault();
+        void submitContactForm(form);
+      }
     };
     document.addEventListener("click", onClick);
     document.addEventListener("submit", onSubmit);

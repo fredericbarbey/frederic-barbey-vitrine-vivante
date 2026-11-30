@@ -45,4 +45,4 @@ use the editor.
 - The newsletter destination is centralized in src/config/site.ts and reused by menu links and the legacy-route redirect to keep the destination consistent.
 - Sitemap is router-derived (src/lib/sitemap.ts); every route sets staticData.sitemap, matching the pages listed in the original sitemap minus redirects.
 - Original tracking is staged in src/lib/original-tracking.ts with exact hostname checks and separate consent/eligibility gates; keep it inactive until those decisions are resolved, to avoid preview traffic and unsafe sensitive-data transmission.
-- Contact submissions live in the private Lovable Cloud table contact_submissions; only validated server code may write them, and the notification recipient stays server-only so visitors can never read messages or redirect delivery.
+- Contact submissions live in the private Lovable Cloud table contact_submissions; its dedicated server route stores validated input then sends the fixed contact template, keeping messages, recipient and template choice unreachable from browser code.

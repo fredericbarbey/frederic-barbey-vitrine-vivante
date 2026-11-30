@@ -4,7 +4,8 @@ import { renderErrorPage } from "./lib/error-page";
 import { THURSDAY_LETTERS_URL } from "./config/site";
 import { attachSupabaseAuth } from "@/integrations/supabase/auth-attacher";
 
-const errorMiddleware = createMiddleware().server(async ({ next }) => {
+const errorMiddleware = createMiddleware().server(async ({ next, request }) => {
+  if (new URL(request.url).pathname.startsWith("/lovable/")) return next();
   try {
     return await next();
   } catch (error) {
@@ -21,6 +22,7 @@ const errorMiddleware = createMiddleware().server(async ({ next }) => {
 
 // Adresses sans barre finale : redirection permanente (301) en une seule étape, comme WordPress.
 const trailingSlashMiddleware = createMiddleware().server(async ({ next, request }) => {
+  if (new URL(request.url).pathname.startsWith("/lovable/")) return next();
   if (request.method === "GET" || request.method === "HEAD") {
     const url = new URL(request.url);
     const p = url.pathname;

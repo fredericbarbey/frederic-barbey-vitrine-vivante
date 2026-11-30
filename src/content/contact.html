@@ -211,7 +211,7 @@
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-283d81f elementor-button-align-center elementor-widget elementor-widget-form" data-id="283d81f" data-element_type="widget" data-e-type="widget" data-settings='{"step_next_label":"Suivant","step_previous_label":"Pr\u00e9c\u00e9dent","button_width":"100","step_type":"number_text","step_icon_shape":"circle"}' data-widget_type="form.default">
 				<div class="elementor-widget-container">
-							<form class="elementor-form" data-fb-nosend="1" name="Nouveau formulaire">
+							<form class="elementor-form" data-fb-contact="1" action="/api/public/contact" method="post" name="Nouveau formulaire">
 			<input type="hidden" name="post_id" value="3626">
 			<input type="hidden" name="form_id" value="283d81f">
 			<input type="hidden" name="referer_title" value="Contacter Frédéric Barbey">
@@ -222,18 +222,22 @@
 								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-100">
 												<label for="form-field-name" class="elementor-field-label">
 								Nom							</label>
-														<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Nom">
+														<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Nom" required="required" aria-required="true" maxlength="100">
 											</div>
 								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-100 elementor-field-required">
 												<label for="form-field-email" class="elementor-field-label">
 								E-mail							</label>
-														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="E-mail" required="required" aria-required="true">
+														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="E-mail" required="required" aria-required="true" maxlength="255">
 											</div>
 								<div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100">
 												<label for="form-field-message" class="elementor-field-label">
 								Message							</label>
-						<textarea class="elementor-field-textual elementor-field  elementor-size-sm" name="form_fields[message]" id="form-field-message" rows="4" placeholder="Message"></textarea>				</div>
-								
+						<textarea class="elementor-field-textual elementor-field  elementor-size-sm" name="form_fields[message]" id="form-field-message" rows="4" placeholder="Message" required="required" aria-required="true" maxlength="5000"></textarea>				</div>
+								<div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+									<label for="form-field-website">Site web</label>
+									<input type="text" name="form_fields[website]" id="form-field-website" tabindex="-1" autocomplete="off" maxlength="200">
+								</div>
+								<div class="elementor-message" data-fb-contact-status role="status" aria-live="polite" hidden></div>
 								<div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
 					<button class="elementor-button elementor-size-md" type="submit">
 						<span class="elementor-button-content-wrapper">

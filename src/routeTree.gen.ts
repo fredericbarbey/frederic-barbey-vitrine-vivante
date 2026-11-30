@@ -69,9 +69,11 @@ import { Route as FormationsNonClasseRouteImport } from './routes/formations.non
 import { Route as FormationsSeFormerRouteImport } from './routes/formations.se-former'
 import { Route as MonCompteSplatRouteImport } from './routes/mon-compte/$'
 import { Route as PanierSplatRouteImport } from './routes/panier/$'
+import { Route as ApiPublicContactRouteImport } from './routes/api/public/contact'
 import { Route as FormationsActuIndexRouteImport } from './routes/formations.actu.index'
 import { Route as FormationsActuPage2RouteImport } from './routes/formations.actu.page.2'
 import { Route as FormationsActuPage3RouteImport } from './routes/formations.actu.page.3'
+import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -405,6 +407,11 @@ const PanierSplatRoute = PanierSplatRouteImport.update({
   path: '/panier/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicContactRoute = ApiPublicContactRouteImport.update({
+  id: '/api/public/contact',
+  path: '/api/public/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FormationsActuIndexRoute = FormationsActuIndexRouteImport.update({
   id: '/formations/actu/',
   path: '/formations/actu/',
@@ -420,6 +427,12 @@ const FormationsActuPage3Route = FormationsActuPage3RouteImport.update({
   path: '/formations/actu/page/3',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LovableEmailTransactionalPreviewRoute =
+  LovableEmailTransactionalPreviewRouteImport.update({
+    id: '/lovable/email/transactional/preview',
+    path: '/lovable/email/transactional/preview',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -482,9 +495,11 @@ export interface FileRoutesByFullPath {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
+  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -547,9 +562,11 @@ export interface FileRoutesByTo {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
+  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -613,9 +630,11 @@ export interface FileRoutesById {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
+  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -680,9 +699,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/api/public/contact'
     | '/formations/actu/'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
+    | '/lovable/email/transactional/preview'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -745,9 +766,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/api/public/contact'
     | '/formations/actu'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
+    | '/lovable/email/transactional/preview'
   id:
     | '__root__'
     | '/'
@@ -810,9 +833,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/api/public/contact'
     | '/formations/actu/'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
+    | '/lovable/email/transactional/preview'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -876,9 +901,11 @@ export interface RootRouteChildren {
   FormationsSeFormerRoute: typeof FormationsSeFormerRoute
   MonCompteSplatRoute: typeof MonCompteSplatRoute
   PanierSplatRoute: typeof PanierSplatRoute
+  ApiPublicContactRoute: typeof ApiPublicContactRoute
   FormationsActuIndexRoute: typeof FormationsActuIndexRoute
   FormationsActuPage2Route: typeof FormationsActuPage2Route
   FormationsActuPage3Route: typeof FormationsActuPage3Route
+  LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -1303,6 +1330,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PanierSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/contact': {
+      id: '/api/public/contact'
+      path: '/api/public/contact'
+      fullPath: '/api/public/contact'
+      preLoaderRoute: typeof ApiPublicContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/formations/actu/': {
       id: '/formations/actu/'
       path: '/formations/actu'
@@ -1322,6 +1356,13 @@ declare module '@tanstack/react-router' {
       path: '/formations/actu/page/3'
       fullPath: '/formations/actu/page/3'
       preLoaderRoute: typeof FormationsActuPage3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lovable/email/transactional/preview': {
+      id: '/lovable/email/transactional/preview'
+      path: '/lovable/email/transactional/preview'
+      fullPath: '/lovable/email/transactional/preview'
+      preLoaderRoute: typeof LovableEmailTransactionalPreviewRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -1409,9 +1450,11 @@ const rootRouteChildren: RootRouteChildren = {
   FormationsSeFormerRoute: FormationsSeFormerRoute,
   MonCompteSplatRoute: MonCompteSplatRoute,
   PanierSplatRoute: PanierSplatRoute,
+  ApiPublicContactRoute: ApiPublicContactRoute,
   FormationsActuIndexRoute: FormationsActuIndexRoute,
   FormationsActuPage2Route: FormationsActuPage2Route,
   FormationsActuPage3Route: FormationsActuPage3Route,
+  LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
