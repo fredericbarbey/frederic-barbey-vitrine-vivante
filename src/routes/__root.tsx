@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1.0, viewport-fit=cover" },
       { title: SITE_TITLE },
-      { name: "description", content: `${SITE_NAME}, ${SITE_IDENTITY.toLowerCase()}.` },
+      { name: "description", content: `${SITE_NAME}, ${SITE_IDENTITY.toLowerCase()}` },
       { property: "og:title", content: SITE_TITLE },
       { property: "og:site_name", content: SITE_NAME },
       { property: "og:type", content: "website" },
