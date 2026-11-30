@@ -38,7 +38,6 @@ import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
 import { Route as MesConferencesAuFestivalOnNeVousDemandePasDyCroireRouteImport } from './routes/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
 import { Route as Mon1erLivreEstSortiRouteImport } from './routes/mon-1er-livre-est-sorti'
 import { Route as MooveAndChillTyrosse12SeptembreRouteImport } from './routes/moove-and-chill-tyrosse-12-septembre'
-import { Route as OutilsPratiquesRouteImport } from './routes/outils-pratiques'
 import { Route as OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRouteImport } from './routes/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
 import { Route as PageDExempleRouteImport } from './routes/page-d-exemple'
 import { Route as PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRouteImport } from './routes/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
@@ -234,11 +233,6 @@ const MooveAndChillTyrosse12SeptembreRoute =
     path: '/moove-and-chill-tyrosse-12-septembre',
     getParentRoute: () => rootRouteImport,
   } as any)
-const OutilsPratiquesRoute = OutilsPratiquesRouteImport.update({
-  id: '/outils-pratiques',
-  path: '/outils-pratiques',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute =
   OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRouteImport.update(
     {
@@ -457,7 +451,6 @@ export interface FileRoutesByFullPath {
   '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
   '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
   '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
-  '/outils-pratiques': typeof OutilsPratiquesRoute
   '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
   '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
@@ -523,7 +516,6 @@ export interface FileRoutesByTo {
   '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
   '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
   '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
-  '/outils-pratiques': typeof OutilsPratiquesRoute
   '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
   '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
@@ -590,7 +582,6 @@ export interface FileRoutesById {
   '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire': typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
   '/mon-1er-livre-est-sorti': typeof Mon1erLivreEstSortiRoute
   '/moove-and-chill-tyrosse-12-septembre': typeof MooveAndChillTyrosse12SeptembreRoute
-  '/outils-pratiques': typeof OutilsPratiquesRoute
   '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   '/page-d-exemple': typeof PageDExempleRoute
   '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique': typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
@@ -658,7 +649,6 @@ export interface FileRouteTypes {
     | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
     | '/mon-1er-livre-est-sorti'
     | '/moove-and-chill-tyrosse-12-septembre'
-    | '/outils-pratiques'
     | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
     | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
@@ -724,7 +714,6 @@ export interface FileRouteTypes {
     | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
     | '/mon-1er-livre-est-sorti'
     | '/moove-and-chill-tyrosse-12-septembre'
-    | '/outils-pratiques'
     | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
     | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
@@ -790,7 +779,6 @@ export interface FileRouteTypes {
     | '/mes-conferences-au-festival-on-ne-vous-demande-pas-dy-croire'
     | '/mon-1er-livre-est-sorti'
     | '/moove-and-chill-tyrosse-12-septembre'
-    | '/outils-pratiques'
     | '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels'
     | '/page-d-exemple'
     | '/passage-sur-abc-talk-de-la-transe-hypnotique-a-la-transe-mediumnique'
@@ -857,7 +845,6 @@ export interface RootRouteChildren {
   MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute: typeof MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute
   Mon1erLivreEstSortiRoute: typeof Mon1erLivreEstSortiRoute
   MooveAndChillTyrosse12SeptembreRoute: typeof MooveAndChillTyrosse12SeptembreRoute
-  OutilsPratiquesRoute: typeof OutilsPratiquesRoute
   OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute: typeof OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute
   PageDExempleRoute: typeof PageDExempleRoute
   PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute: typeof PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
@@ -1097,13 +1084,6 @@ declare module '@tanstack/react-router' {
       path: '/moove-and-chill-tyrosse-12-septembre'
       fullPath: '/moove-and-chill-tyrosse-12-septembre'
       preLoaderRoute: typeof MooveAndChillTyrosse12SeptembreRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/outils-pratiques': {
-      id: '/outils-pratiques'
-      path: '/outils-pratiques'
-      fullPath: '/outils-pratiques'
-      preLoaderRoute: typeof OutilsPratiquesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ouverture-de-la-caverne-celeste-notre-boutique-dobjets-esoteriques-et-spirituels': {
@@ -1388,7 +1368,6 @@ const rootRouteChildren: RootRouteChildren = {
     MesConferencesAuFestivalOnNeVousDemandePasDyCroireRoute,
   Mon1erLivreEstSortiRoute: Mon1erLivreEstSortiRoute,
   MooveAndChillTyrosse12SeptembreRoute: MooveAndChillTyrosse12SeptembreRoute,
-  OutilsPratiquesRoute: OutilsPratiquesRoute,
   OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute:
     OuvertureDeLaCaverneCelesteNotreBoutiqueDobjetsEsoteriquesEtSpirituelsRoute,
   PageDExempleRoute: PageDExempleRoute,
