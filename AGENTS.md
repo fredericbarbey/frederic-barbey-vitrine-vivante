@@ -42,5 +42,6 @@ use the editor.
 - Georgia headings get a local("Georgia") then Gelasio @font-face in src/styles.css so devices without Georgia render like the original.
 - Lot-3 articles and category pages are generated from the original HTML the same way as lot 2; Elementor single-post template post-4352.css stays inline in each article file.
 - Server redirects (old shop paths, duplicates, external 301s, missing trailing slash) live in src/start.ts request middleware so crawlers get a single real 301.
+- The newsletter destination is centralized in src/config/site.ts and reused by menu links and the legacy-route redirect to keep the destination consistent.
 - Sitemap is router-derived (src/lib/sitemap.ts); every route sets staticData.sitemap, matching the pages listed in the original sitemap minus redirects.
 - Original tracking is staged in src/lib/original-tracking.ts with exact hostname checks and separate consent/eligibility gates; keep it inactive until those decisions are resolved, to avoid preview traffic and unsafe sensitive-data transmission.

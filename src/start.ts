@@ -1,6 +1,7 @@
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
+import { THURSDAY_LETTERS_URL } from "./config/site";
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
@@ -28,6 +29,7 @@ const trailingSlashMiddleware = createMiddleware().server(async ({ next, request
     }
     // Redirections vers d'autres sites, reprises de l'original (301).
     const external: Record<string, string> = {
+      "/mails-prives/": THURSDAY_LETTERS_URL,
       "/formations-en-ligne/": "https://formations-fredericbarbey.com/",
       "/guides-spirituels/": "https://formation-elearning.com/communiquer-avec-les-guides-77/",
       "/therapeute-a-succes-la-methode/": "https://formation-elearning.com/therapeute-a-succes/",

@@ -1,20 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import html from "@/content/mails-prives.html?raw";
-import { HtmlContent } from "@/components/site/HtmlContent";
-import { InternalNav } from "@/components/site/InternalNav";
-import { pageHead } from "@/config/site";
+import { createFileRoute, redirect } from "@tanstack/react-router";
+import { pageHead, THURSDAY_LETTERS_URL } from "@/config/site";
 
 export const Route = createFileRoute("/mails-prives")({
   staticData: { sitemap: false },
-  head: () => pageHead("Mails privés de Frédéric Barbey — Lettres spirituelles", "Recevez gratuitement les mails privés de Frédéric Barbey : textes spirituels, histoires inspirantes, exercices simples et conseils pratiques.", "/mails-prives/", { noindex: true }),
-  component: Page,
+  head: () => pageHead("Les lettres du jeudi | Frédéric Barbey", "Les lettres du jeudi de Frédéric Barbey.", "/mails-prives/", { noindex: true }),
+  beforeLoad: () => { throw redirect({ to: "/", href: THURSDAY_LETTERS_URL, reloadDocument: true, statusCode: 301 }); },
 });
-
-function Page() {
-  return (
-    <>
-      <InternalNav />
-      <HtmlContent html={html} />
-    </>
-  );
-}

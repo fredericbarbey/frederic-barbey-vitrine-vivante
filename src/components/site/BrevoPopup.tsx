@@ -27,7 +27,7 @@ export function BrevoPopup() {
 
   if (!open) return null;
   return (
-    <div className="fb-brevo-popup" role="dialog" aria-modal="true" aria-label="Inscription aux mails privés" onClick={() => setOpen(false)}>
+    <div className="fb-brevo-popup" role="dialog" aria-modal="true" aria-label="Formulaire d'inscription Brevo" onClick={() => setOpen(false)}>
       <div className="fb-brevo-popup__box" onClick={(e) => e.stopPropagation()}>
         <button type="button" className="fb-brevo-popup__close" aria-label="Fermer" onClick={() => setOpen(false)}>×</button>
         <iframe width="540" height="550" src={BREVO_FORM_URL} title="Formulaire d'inscription" style={{ display: "block", marginLeft: "auto", marginRight: "auto", maxWidth: "100%", border: 0 }} allowFullScreen />

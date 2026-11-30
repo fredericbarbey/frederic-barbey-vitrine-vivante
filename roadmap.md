@@ -8,3 +8,5 @@
 - [x] Lot 3 : 29 articles, catégories, pages application, redirections, sitemap
 - [x] Lot 4 : proposition d’envoi sans activation, emplacement Brevo vide, inventaire des codes dans les sources conservées
 - [ ] Lot 4 : activation des codes sur les deux domaines autorisés uniquement ; attend choix de consentement et vérification des restrictions Meta concernant les données sensibles
+
+- [x] Remplacer les lettres privées par les lettres du jeudi et rediriger l’ancienne adresse

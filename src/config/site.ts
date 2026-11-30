@@ -3,6 +3,7 @@ export const SITE_NAME = "Frédéric Barbey";
 export const SITE_IDENTITY = "Éveiller les consciences, partager le savoir et accompagner chacun vers sa propre lumière.";
 export const SITE_TITLE = `${SITE_NAME} | ${SITE_IDENTITY}`;
 export const SITE_FOOTER_INTRO = `${SITE_IDENTITY} Livres, stages et séances de Résonance Coactive.`;
+export const THURSDAY_LETTERS_URL = "https://espace.formation-elearning.com/lettre-du-jeudi/";
 
 export const MOBILE_MENU = [
   { label: "Accueil", href: "/" },
@@ -12,7 +13,7 @@ export const MOBILE_MENU = [
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
   { label: "Outils pratiques", href: "/outils-pratiques/" },
-  { label: "Mails privés", href: "/mails-prives/" },
+  { label: "Les lettres du jeudi", href: THURSDAY_LETTERS_URL },
   { label: "À propos", href: "/histoire/" },
 ] as const;
 
