@@ -15,3 +15,4 @@
 - [x] Supprimer les outils pratiques : page retirée des deux menus et du pied de page, ancienne adresse renvoyant vers l’accueil
 - [x] « L’école » doit envoyer vers formations-fredericbarbey.com
 - Témoignages sur l'accueil : en attente des vrais textes de Frédéric
+- Ancienneté sur l'accueil : tranché le 30/11/2026, garder « Depuis plus de quinze ans », aucune modification
