@@ -4,11 +4,13 @@ export const SITE_IDENTITY = "Éveiller les consciences, partager le savoir et a
 export const SITE_TITLE = `${SITE_NAME} | ${SITE_IDENTITY}`;
 export const SITE_FOOTER_INTRO = `${SITE_IDENTITY} Livres, stages et séances de Résonance Coactive.`;
 export const THURSDAY_LETTERS_URL = "https://espace.formation-elearning.com/lettre-du-jeudi/";
+// Destination du lien « L'école », dans les menus et le pied de page.
+export const SCHOOL_URL = "https://formations-fredericbarbey.com/";
 
 export const MOBILE_MENU = [
   { label: "Accueil", href: "/" },
   { label: "Résonance Coactive", href: "https://resonancecoactive.com/", newTab: true },
-  { label: "L’école", href: "https://resonantia-formations.com/" },
+  { label: "L’école", href: SCHOOL_URL },
   { label: "Stages", href: "/stages/" },
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
@@ -18,7 +20,7 @@ export const MOBILE_MENU = [
 
 // Menu de bureau des pages intérieures, tel qu'affiché sur le site d'origine.
 export const INTERNAL_MENU = [
-  { label: "L’école", href: "https://resonantia-formations.com/" },
+  { label: "L’école", href: SCHOOL_URL },
   { label: "Stages", href: "/stages/" },
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },

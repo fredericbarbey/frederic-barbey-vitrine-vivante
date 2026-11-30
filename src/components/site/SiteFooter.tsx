@@ -1,4 +1,4 @@
-import { SITE_FOOTER_INTRO, SITE_NAME } from "@/config/site";
+import { SCHOOL_URL, SITE_FOOTER_INTRO, SITE_NAME } from "@/config/site";
 
 export function SiteFooter() {
   return (
@@ -12,7 +12,7 @@ export function SiteFooter() {
         </nav>
         <nav className="fb-global-footer-2026__links" aria-label="Écosystème du pied de page">
           <a href="/actu/">Actualités</a>
-          <a href="https://resonantia-formations.com/">L’école Resonantia</a>
+          <a href={SCHOOL_URL}>L’école Resonantia</a>
         </nav>
         <div className="fb-global-footer-2026__socials" aria-label="Réseaux sociaux">
           <a href="https://www.facebook.com/fredericbarbeyofficiel/" aria-label="Facebook"><span>f</span></a>
