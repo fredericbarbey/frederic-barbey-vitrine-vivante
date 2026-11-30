@@ -14,3 +14,4 @@
 - [x] Vérifier les 57 adresses prévues dans les lots : aucune page ni contenu manquant, toutes répondent dans l’aperçu ; l’ancien formulaire redirige vers les lettres du jeudi
 - [x] Supprimer les outils pratiques : page retirée des deux menus et du pied de page, ancienne adresse renvoyant vers l’accueil
 - [x] « L’école » doit envoyer vers formations-fredericbarbey.com
+- Témoignages sur l'accueil : en attente des vrais textes de Frédéric
