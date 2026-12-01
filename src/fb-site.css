@@ -341,3 +341,32 @@ body.page-id-17561 .page-header,body.page-id-373 .page-header,body.page-id-88600
 .fb-brevo-popup__box{position:relative;background:#fff;max-width:100%;max-height:100%;overflow:auto}
 .fb-brevo-popup__close{position:absolute;top:4px;right:10px;font-size:28px;line-height:1;background:none;border:0;cursor:pointer;color:#333}
 .fb-internal-text-menu-final__links a[href="/coaching/#reserver"]{background:#191512;color:#fffaf0!important;padding:10px 18px;border-radius:999px}
+
+/* === Ambiance nuit et or (carte blanche 01/12/2026) === */
+html,body{background:#0b0a10!important;color:#f4eee3}
+.fb-wp-body,.fb-wp-body .elementor-widget-text-editor,.fb-wp-body p,.fb-wp-body li{color:inherit}
+.fb-wp-body{color:#e8e1d5}
+.fb-wp-body h1,.fb-wp-body h2,.fb-wp-body h3,.fb-wp-body h4,.fb-about-page h1,.fb-about-page h2,.fb-about-page h3,.fb-coach-page h1,.fb-coach-page h2,.fb-coach-page h3{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:400!important}
+.fb-global-footer-2026{background:#07060b!important;border-top:1px solid rgba(230,179,90,.22)!important}
+.fb-global-footer-2026 a:hover{color:#e6b35a!important}
+.fb-global-footer-2026__intro{font-family:'Cormorant Garamond',Georgia,serif!important}
+@media all{
+html body.fb-force-mobile-menu .fb-mobile-v2-bar{background:rgba(11,10,16,.82)!important;backdrop-filter:blur(14px)!important;border-color:rgba(244,238,227,.14)!important;color:#f4eee3!important;box-shadow:0 16px 44px rgba(0,0,0,.5)!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-brand{color:#f4eee3!important;font-family:'Cormorant Garamond',Georgia,serif!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-toggle{background:linear-gradient(100deg,#e6b35a,#ff8a4c)!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-toggle i,body .fb-mobile-v2-toggle i:before,body .fb-mobile-v2-toggle i:after{background:#160f06!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-panel{background:#14121b!important;border-color:rgba(244,238,227,.14)!important;box-shadow:0 30px 80px rgba(0,0,0,.6)!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-title{color:#f4eee3!important;font-family:'Cormorant Garamond',Georgia,serif!important}
+html body.fb-force-mobile-menu .fb-mobile-v2-links a{background:rgba(244,238,227,.06)!important;color:#f4eee3!important;border-color:rgba(244,238,227,.1)!important}
+}
+html body .fb-internal-text-menu-final{background:rgba(11,10,16,.92)!important;border-bottom:1px solid rgba(244,238,227,.1)!important;box-shadow:none!important}
+html body .fb-internal-text-menu-final__brand{color:#f4eee3!important;font-family:'Cormorant Garamond',Georgia,serif!important}
+html body .fb-internal-text-menu-final__links a{color:rgba(244,238,227,.7)!important;font-weight:500!important}
+html body .fb-internal-text-menu-final__links a:hover{color:#e6b35a!important}
+html body .fb-wp-body{--e-global-color-text:#e8e1d5;--e-global-color-primary:#f4eee3;--e-global-color-secondary:#1d1828;--e-global-color-accent:#1d1828}
+html body .fb-wp-body .elementor-widget-text-editor,html body .fb-wp-body .elementor-widget-text-editor *:not(a),html body .fb-wp-body .elementor-heading-title,html body .fb-wp-body .entry-content p,html body .fb-wp-body .elementor-field-label,html body .fb-wp-body label{color:#e8e1d5!important}
+html body .fb-wp-body .elementor-widget-text-editor a{color:#e6b35a!important}
+html body .fb-wp-body .elementor-shape-fill{fill:#0b0a10!important}
+html body .fb-wp-body input,html body .fb-wp-body textarea,html body .fb-wp-body select{background:rgba(244,238,227,.05)!important;color:#f4eee3!important;border-color:rgba(244,238,227,.18)!important}
+html body .fb-wp-body button[type=submit],html body .fb-wp-body .elementor-button{background:linear-gradient(100deg,#e6b35a,#ff8a4c)!important;color:#160f06!important;border:0!important}
+html body .fb-global-footer-2026__legal{background:#050408!important}
