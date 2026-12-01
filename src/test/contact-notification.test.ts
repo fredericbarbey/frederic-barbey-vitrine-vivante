@@ -3,7 +3,7 @@ import { template } from "@/lib/email-templates/contact-notification";
 
 describe("Contact notification settings", () => {
   it("always notifies Frédéric’s fixed contact address", () => {
-    expect(template.to).toBe("contact@fredericbarbey.com");
+    expect(template.to).toBe("fred.barbey.fb@gmail.com");
   });
 
   it("uses the approved subject", () => {

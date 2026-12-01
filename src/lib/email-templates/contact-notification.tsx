@@ -47,7 +47,7 @@ export const template = {
     phone: "06 00 00 00 00",
     message: "Bonjour, je souhaite avoir un renseignement.",
   },
-  to: "contact@fredericbarbey.com",
+  to: "fred.barbey.fb@gmail.com",
 } satisfies TemplateEntry;
 
 const main = {
