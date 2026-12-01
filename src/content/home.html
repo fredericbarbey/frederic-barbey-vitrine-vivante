@@ -6,85 +6,122 @@
 .fb-nav-cta{background:#191512;color:#fffaf0!important;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
 </style>
 <style id="fbx-home">
-.fbx{--ink:#1b1712;--muted:#665c50;--paper:#f7f2e8;--cream:#fffbf3;--gold:#a8843d;--line:rgba(27,23,18,.1);background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
-.fbx *{box-sizing:border-box}.fbx a{text-decoration:none;color:inherit}
-.fbx h1,.fbx h2,.fbx h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.025em;margin:0}
-.fbx p{margin:0 auto}
-.fbx-w{width:min(1080px,calc(100vw - 40px));margin:0 auto}
-.fbx-sec{padding:clamp(72px,9vw,120px) 0}
-.fbx-eye{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.fbx-orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:22px auto}.fbx-orn:before,.fbx-orn:after{content:"";width:48px;height:1px;background:var(--gold);opacity:.6}.fbx-orn span{width:6px;height:6px;transform:rotate(45deg);background:var(--gold)}
-.fbx-h2{font-size:clamp(32px,4.2vw,52px);line-height:1.08;margin-top:14px!important}
-.fbx-txt{max-width:640px;font-size:17px;line-height:1.8;color:var(--muted)}.fbx-txt+.fbx-txt{margin-top:14px}
-.fbx-btn{display:inline-block;padding:16px 32px;border-radius:999px;background:var(--ink);color:var(--cream)!important;font-weight:700;font-size:15px;transition:background .2s}.fbx-btn:hover{background:#3b3125}
-.fbx-btn.gold{background:var(--gold);color:#fff!important}.fbx-btn.gold:hover{background:#8e6e31}
-.fbx-link{font-weight:700;font-size:15px;border-bottom:1px solid currentColor;padding-bottom:3px}
-.fbx-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 28px;margin-top:34px}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap');
+.fbn{--night:#0b0a10;--night2:#14121b;--ink:#f4eee3;--mute:rgba(244,238,227,.62);--gold:#e6b35a;--ember:#ff8a4c;--line:rgba(244,238,227,.12);background:var(--night);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow:hidden;position:relative}
+.fbn *{box-sizing:border-box}.fbn a{color:inherit;text-decoration:none}.fbn p{margin:0}
+.fbn h1,.fbn h2,.fbn h3{font-weight:400!important;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;margin:0;letter-spacing:-.03em}
+.fbn em{font-style:italic;background:linear-gradient(100deg,var(--gold),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.fbn:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.fbn-w{width:min(1240px,calc(100vw - 48px));margin:0 auto;position:relative}
+.fbn-eye{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.fbn-btn{display:inline-flex;align-items:center;gap:12px;padding:18px 30px;border-radius:999px;background:linear-gradient(100deg,var(--gold),var(--ember));color:#160f06!important;font-weight:600;font-size:15px;box-shadow:0 0 50px -8px rgba(255,150,70,.6);transition:transform .3s,box-shadow .3s}
+.fbn-btn:hover{transform:translateY(-2px);box-shadow:0 0 70px -6px rgba(255,150,70,.8)}
+.fbn-ghost{display:inline-flex;padding:17px 28px;border-radius:999px;border:1px solid var(--line);font-weight:500;font-size:15px;transition:border-color .3s}.fbn-ghost:hover{border-color:var(--gold)}
+/* nav */
+.fbn-nav{position:absolute;top:0;left:0;right:0;z-index:20}
+.fbn-nav .fbn-w{display:flex;justify-content:space-between;align-items:center;min-height:88px;gap:20px}
+.fbn-brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;letter-spacing:-.02em;white-space:nowrap}
+.fbn-links{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.fbn-links a{font-size:14px;color:var(--mute);transition:color .2s}.fbn-links a:hover{color:var(--ink)}
+.fbn-links .fbn-cta{color:var(--ink);border:1px solid rgba(230,179,90,.5);padding:10px 20px;border-radius:999px}
+@media(max-width:860px){.fbn-nav{display:none}.fbn-hero{padding-top:110px}}
 /* hero */
-.fbx-hero{padding:clamp(56px,7vw,96px) 0 clamp(56px,7vw,88px);background:radial-gradient(ellipse at 50% 0%,#fffbf3 0%,var(--paper) 70%)}
-.fbx-portrait{width:clamp(180px,22vw,240px);aspect-ratio:1;border-radius:50%;margin:0 auto;background:url('/__l5e/assets-v1/d4096949-517a-42fe-b5ea-f9373f156c54/LCadot-photographe-63-1024x684.jpg') 36% 22%/auto 150% no-repeat;box-shadow:0 0 0 8px var(--cream),0 0 0 9px rgba(168,132,61,.35),0 30px 60px -25px rgba(40,28,12,.45)}
-.fbx-cap{margin:34px auto 0;font-size:14px;color:var(--muted);max-width:420px;line-height:1.6}.fbx-cap strong{display:block;color:var(--ink);font-size:13px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:4px}
-.fbx-hero h1{font-size:clamp(36px,5.2vw,66px);line-height:1.06;max-width:900px;margin:0 auto}
-.fbx-hero h1 span{display:block}.fbx-hero h1 em{font-style:italic;color:var(--gold)}
-.fbx-lead{max-width:620px;font-size:clamp(16px,1.4vw,18px);line-height:1.8;color:var(--muted);margin-top:26px!important}
-.fbx-stats{display:flex;justify-content:center;margin:56px auto 0;max-width:760px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fbx-stat{flex:1;padding:26px 8px}.fbx-stat+.fbx-stat{border-left:1px solid var(--line)}
-.fbx-stat strong{display:block;font-family:Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,40px);white-space:nowrap}.fbx-stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
-@media(max-width:620px){.fbx-hero h1 span{display:inline}}
-/* cards */
-.fbx-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:52px}
-.fbx-card{display:flex;flex-direction:column;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s,box-shadow .25s}
-.fbx-card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(40,28,12,.45)}
-.fbx-card__img{width:100%;aspect-ratio:16/9;background-size:cover;background-position:center}
-.fbx-card__b{display:flex;flex-direction:column;align-items:center;flex:1;padding:28px 30px 32px}
-.fbx-card h3{font-size:28px;line-height:1.15;margin:10px 0 12px}
-.fbx-card p{font-size:15.5px;line-height:1.7;color:var(--muted);max-width:400px;margin-bottom:22px}
-.fbx-card .fbx-link{margin-top:auto}
-@media(max-width:760px){.fbx-cards{grid-template-columns:1fr}}
-/* photo */
-.fbx-photo{width:100%;max-width:880px;aspect-ratio:16/9;margin:0 auto 52px;border-radius:24px;background-size:cover;background-position:center 30%;box-shadow:0 34px 70px -40px rgba(40,28,12,.55)}
-.fbx-cream{background:var(--cream)}
-.fbx-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:26px}.fbx-tags span{padding:8px 16px;border-radius:999px;border:1px solid rgba(168,132,61,.4);font-size:13px;font-weight:600;color:#6d5426}
-.fbx-news{background:var(--ink);color:var(--cream)}.fbx-news .fbx-txt{color:rgba(255,251,243,.75)}.fbx-news .fbx-eye{color:#d9bd7c}
-.fbx-home-wrap .fb-home-booking{background:var(--paper)}
+.fbn-hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 70px;position:relative}
+.fbn-hero__bg{position:absolute;inset:0;background:url('/__l5e/assets-v1/d4096949-517a-42fe-b5ea-f9373f156c54/LCadot-photographe-63-1024x684.jpg') 30% 25%/cover no-repeat;filter:grayscale(.3) contrast(1.05)}
+.fbn-hero__bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,16,.2) 0%,rgba(11,10,16,.75) 55%,var(--night) 100%),linear-gradient(0deg,var(--night) 0%,transparent 45%)}
+.fbn-glow{position:absolute;width:60vw;height:60vw;right:-15vw;top:-20vw;border-radius:50%;background:radial-gradient(circle,rgba(255,138,76,.28),transparent 60%);filter:blur(20px);animation:fbnpulse 9s ease-in-out infinite}
+@keyframes fbnpulse{50%{transform:scale(1.15);opacity:.7}}
+.fbn-hero__c{margin-left:auto;max-width:720px}
+.fbn-hero h1{font-size:clamp(48px,7.6vw,118px)!important;line-height:.92!important;margin:22px 0 30px}
+.fbn-hero h1 span{display:block}
+.fbn-lead{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:var(--mute);max-width:540px}
+.fbn-acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.fbn-cap{position:absolute;left:0;bottom:0;font-size:13px;line-height:1.6;color:var(--mute);max-width:300px;border-left:1px solid var(--gold);padding-left:16px}.fbn-cap strong{display:block;color:var(--ink);font-weight:500}
+@media(max-width:900px){.fbn-hero__bg{background-position:22% 20%}.fbn-hero__bg:after{background:linear-gradient(0deg,var(--night) 25%,rgba(11,10,16,.55) 70%,rgba(11,10,16,.3))}.fbn-cap{position:static;margin-top:44px}}
+/* stats marquee */
+.fbn-stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr)}
+.fbn-stat{padding:46px 24px;text-align:center}.fbn-stat+.fbn-stat{border-left:1px solid var(--line)}
+.fbn-stat strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(40px,5.5vw,80px);line-height:1;white-space:nowrap;background:linear-gradient(180deg,var(--ink),rgba(244,238,227,.45));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fbn-stat span{display:block;margin-top:12px;font-size:13px;color:var(--mute)}
+@media(max-width:620px){.fbn-stats{grid-template-columns:1fr}.fbn-stat+.fbn-stat{border-left:0;border-top:1px solid var(--line)}}
+/* sections */
+.fbn-sec{padding:clamp(90px,12vw,170px) 0}
+.fbn-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:64px}
+.fbn-h2{font-size:clamp(40px,5.6vw,84px);line-height:1}
+.fbn-txt{font-size:17px;line-height:1.8;color:var(--mute);max-width:520px}.fbn-txt+.fbn-txt{margin-top:16px}
+@media(max-width:820px){.fbn-head{grid-template-columns:1fr}}
+/* doors */
+.fbn-doors{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.fbn-door{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;padding:34px;isolation:isolate;border:1px solid var(--line)}
+.fbn-door:nth-child(1){grid-column:span 7}.fbn-door:nth-child(2){grid-column:span 5}.fbn-door:nth-child(3){grid-column:span 5}.fbn-door:nth-child(4){grid-column:span 7}
+.fbn-door__img{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.fbn-door:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,10,16,.95) 15%,rgba(11,10,16,.35) 65%,rgba(11,10,16,.1))}
+.fbn-door:hover .fbn-door__img{transform:scale(1.07)}
+.fbn-door h3{font-size:clamp(30px,3vw,44px);line-height:1.05;margin:12px 0 12px;overflow-wrap:anywhere}
+.fbn-door p{color:var(--mute);font-size:15px;line-height:1.65;max-width:420px}
+.fbn-door .fbn-go{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14px;font-weight:600}
+.fbn-go i{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(230,179,90,.5);font-style:normal;color:var(--gold);transition:background .3s,color .3s}
+.fbn-door:hover .fbn-go i{background:var(--gold);color:#160f06}
+@media(max-width:820px){.fbn-door{grid-column:1/-1!important;min-height:380px}}
+/* split */
+.fbn-split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.fbn-split.rev .fbn-pic{order:2}
+.fbn-pic{aspect-ratio:4/5;border-radius:220px 220px 28px 28px;background-size:cover;background-position:center;position:relative;box-shadow:0 60px 120px -50px rgba(255,138,76,.35)}
+.fbn-pic:before{content:"";position:absolute;inset:-14px;border-radius:234px 234px 40px 40px;border:1px solid rgba(230,179,90,.3)}
+.fbn-tags{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}.fbn-tags span{padding:9px 18px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--mute)}
+@media(max-width:820px){.fbn-split{grid-template-columns:1fr}.fbn-split.rev .fbn-pic{order:0}.fbn-pic{max-width:440px;width:100%;margin:0 auto}}
+.fbn-quote{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(50px,8vw,132px);line-height:.95;letter-spacing:-.04em;margin-bottom:40px!important}
+/* letters */
+.fbn-news{text-align:center;position:relative}
+.fbn-news:before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;max-width:140vw;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(230,179,90,.18),transparent 60%)}
+.fbn-news .fbn-txt{margin:24px auto 40px}
+.fbn-home-wrap{}
+/* booking restyle */
+.fb-home-booking{background:var(--night,#0b0a10)!important;color:#f4eee3!important;border-top:1px solid rgba(244,238,227,.12)}
+.fb-home-booking h2{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:300!important;color:#f4eee3!important}
+.fb-home-booking p{color:rgba(244,238,227,.62)!important}
+.fb-home-booking__eyebrow{background:transparent!important;color:#e6b35a!important;border-color:rgba(230,179,90,.45)!important}
+.fb-home-booking__prices span{background:rgba(244,238,227,.07)!important;color:#f4eee3!important;border:1px solid rgba(244,238,227,.12)}
+.fb-home-booking__frame{background-color:#fffaf0!important;border-radius:28px!important;box-shadow:0 60px 120px -50px rgba(255,138,76,.35)!important}
+.fb-home-booking__actions a{background:linear-gradient(100deg,#e6b35a,#ff8a4c)!important;color:#160f06!important}
 </style>
-<div class="fb-clean-home fbx" id="fb-clean-home-2026"><nav class="fb-nav" aria-label="Navigation principale" style="position:relative;z-index:20;background:rgba(255,250,240,.94);border-bottom:1px solid rgba(25,21,18,.10);box-shadow:0 8px 26px rgba(60,45,25,.04);"><div class="fb-nav-inner" style="width:min(1180px,calc(100vw - 48px));margin:0 auto;min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px;"><a class="fb-brand" href="/" style="font-family:Georgia,'Times New Roman',serif;font-size:23px;color:#191512;text-decoration:none;letter-spacing:-.03em;white-space:nowrap;">Frédéric Barbey</a><div class="fb-nav-links" style="display:flex;align-items:center;justify-content:flex-end;gap:24px;flex-wrap:wrap;"><a href="https://formations-fredericbarbey.com/" style="font-size:14px;color:#2d2822;font-weight:650;text-decoration:none;white-space:nowrap;" target="_blank" rel="noopener">L’école</a><a href="/stages/" style="font-size:14px;color:#2d2822;font-weight:650;text-decoration:none;white-space:nowrap;">Stages</a><a href="/actu/" style="font-size:14px;color:#2d2822;font-weight:650;text-decoration:none;white-space:nowrap;">Actualités</a><a href="/livres/" style="font-size:14px;color:#2d2822;font-weight:650;text-decoration:none;white-space:nowrap;">Livres</a><a href="/histoire/" style="font-size:14px;color:#2d2822;font-weight:650;text-decoration:none;white-space:nowrap;">À propos</a><a class="fb-nav-cta" href="/coaching/#reserver">Réserver</a></div></div></nav>
-<section class="fbx-hero"><div class="fbx-w">
-<div class="fbx-portrait" role="img" aria-label="Frédéric Barbey"></div>
-<p class="fbx-cap"><strong>Frédéric Barbey</strong>Auteur, thérapeute transpersonnel, formateur et fondateur de Resonantia Formations.</p>
-<div class="fbx-orn"><span></span></div>
+<div class="fb-clean-home fbn" id="fb-clean-home-2026">
+<nav class="fbn-nav" aria-label="Navigation principale"><div class="fbn-w"><a class="fbn-brand" href="/">Frédéric Barbey</a><div class="fbn-links"><a href="https://formations-fredericbarbey.com/" target="_blank" rel="noopener">L’école</a><a href="/stages/">Stages</a><a href="/actu/">Actualités</a><a href="/livres/">Livres</a><a href="/histoire/">À propos</a><a class="fbn-cta" href="/coaching/#reserver">Réserver</a></div></div></nav>
+<section class="fbn-hero"><div class="fbn-hero__bg" role="img" aria-label="Frédéric Barbey"></div><div class="fbn-glow"></div>
+<div class="fbn-w"><div class="fbn-hero__c">
+<span class="fbn-eye">Frédéric Barbey</span>
 <h1><span>Éveiller les consciences,</span> <span>partager le savoir</span> <span>et accompagner chacun</span> <span><em>vers sa propre lumière.</em></span></h1>
-<p class="fbx-lead">Depuis plus de quinze ans, Frédéric Barbey accompagne celles et ceux qui cherchent un sens et veulent se libérer de ce qui pèse. Il forme aussi les thérapeutes qui veulent accompagner à leur tour.</p>
-<div class="fbx-actions"><a class="fbx-btn gold" href="/coaching/#reserver">Réserver</a><a class="fbx-link" href="/histoire/">À propos</a></div>
-<div class="fbx-stats"><div class="fbx-stat"><strong>4 M</strong><span>de vues par an sur YouTube</span></div><div class="fbx-stat"><strong>20+</strong><span>ouvrages publiés</span></div><div class="fbx-stat"><strong>30 000+</strong><span>élèves formés</span></div></div>
+<p class="fbn-lead">Depuis plus de quinze ans, Frédéric Barbey accompagne celles et ceux qui cherchent un sens et veulent se libérer de ce qui pèse. Il forme aussi les thérapeutes qui veulent accompagner à leur tour.</p>
+<div class="fbn-acts"><a class="fbn-btn" href="/coaching/#reserver">Réserver <span aria-hidden="true">→</span></a><a class="fbn-ghost" href="/histoire/">À propos</a></div>
+</div>
+<p class="fbn-cap"><strong>Frédéric Barbey</strong>Auteur, thérapeute transpersonnel, formateur et fondateur de Resonantia Formations.</p>
 </div></section>
-<section class="fbx-sec fbx-cream"><div class="fbx-w">
-<h2 class="fbx-h2">Choisissez votre porte d’entrée.</h2><div class="fbx-orn"><span></span></div>
-<p class="fbx-txt">Chaque espace répond à un besoin différent : se professionnaliser, explorer sa vie intérieure, suivre un programme court ou pratiquer gratuitement.</p>
-<div class="fbx-cards">
-<a class="fbx-card" href="https://formations-fredericbarbey.com/" target="_blank" rel="noopener"><div class="fbx-card__img" style="background-image:url('/__l5e/assets-v1/ba1f9cbb-5490-462a-a8a7-c978ac8d7f8b/light_card_resonantia_opt.webp')"></div><div class="fbx-card__b"><span class="fbx-eye">École</span><h3>Resonantia</h3><p>Formations professionnelles en hypnose thérapeutique, accompagnement, spécialisations et mentorat.</p><span class="fbx-link">Découvrir l’école</span></div></a>
-<a class="fbx-card" href="https://academieduspirituel.com/" target="_blank" rel="noopener"><div class="fbx-card__img" style="background-image:url('/__l5e/assets-v1/0f81dbb2-f89c-4ffd-af41-6acb4adbd709/light_card_academie_opt.webp')"></div><div class="fbx-card__b"><span class="fbx-eye">Transmission</span><h3>Académie du Spirituel</h3><p>Un univers d’enseignements et de pratiques pour approfondir la dimension spirituelle de l’accompagnement.</p><span class="fbx-link">Explorer l’univers</span></div></a>
-<a class="fbx-card" href="https://formations-fredericbarbey.com/" target="_blank" rel="noopener"><div class="fbx-card__img" style="background-image:url('/__l5e/assets-v1/2eb6567f-4efb-4473-a9fc-08a15779c577/light_card_elearning_opt.webp')"></div><div class="fbx-card__b"><span class="fbx-eye">Programmes</span><h3>formations-fredericbarbey.com</h3><p>Petits programmes, initiations et parcours accessibles à votre rythme, 100 % en ligne.</p><span class="fbx-link">Voir les programmes</span></div></a>
-<a class="fbx-card" href="https://www.youtube.com/c/FredericBarbey/featured" target="_blank" rel="noopener"><div class="fbx-card__img" style="background-image:url('/__l5e/assets-v1/816ec80b-4bb4-414d-8393-057e44fac06f/light_card_youtube_opt.webp')"></div><div class="fbx-card__b"><span class="fbx-eye">Gratuit</span><h3>YouTube</h3><p>Des centaines de séances d’hypnose, méditations et transmissions accessibles librement.</p><span class="fbx-link">Voir la chaîne</span></div></a>
+<div class="fbn-stats"><div class="fbn-stat"><strong>4 M</strong><span>de vues par an sur YouTube</span></div><div class="fbn-stat"><strong>20+</strong><span>ouvrages publiés</span></div><div class="fbn-stat"><strong>30 000+</strong><span>élèves formés</span></div></div>
+<section class="fbn-sec"><div class="fbn-w">
+<div class="fbn-head"><h2 class="fbn-h2">Choisissez votre <em>porte d’entrée.</em></h2><p class="fbn-txt">Chaque espace répond à un besoin différent : se professionnaliser, explorer sa vie intérieure, suivre un programme court ou pratiquer gratuitement.</p></div>
+<div class="fbn-doors">
+<a class="fbn-door" href="https://formations-fredericbarbey.com/" target="_blank" rel="noopener"><div class="fbn-door__img" style="background-image:url('/__l5e/assets-v1/ba1f9cbb-5490-462a-a8a7-c978ac8d7f8b/light_card_resonantia_opt.webp')"></div><div><span class="fbn-eye">École</span><h3>Resonantia</h3><p>Formations professionnelles en hypnose thérapeutique, accompagnement, spécialisations et mentorat.</p><span class="fbn-go"><i>→</i>Découvrir l’école</span></div></a>
+<a class="fbn-door" href="https://academieduspirituel.com/" target="_blank" rel="noopener"><div class="fbn-door__img" style="background-image:url('/__l5e/assets-v1/0f81dbb2-f89c-4ffd-af41-6acb4adbd709/light_card_academie_opt.webp')"></div><div><span class="fbn-eye">Transmission</span><h3>Académie du Spirituel</h3><p>Un univers d’enseignements et de pratiques pour approfondir la dimension spirituelle de l’accompagnement.</p><span class="fbn-go"><i>→</i>Explorer l’univers</span></div></a>
+<a class="fbn-door" href="https://formations-fredericbarbey.com/" target="_blank" rel="noopener"><div class="fbn-door__img" style="background-image:url('/__l5e/assets-v1/2eb6567f-4efb-4473-a9fc-08a15779c577/light_card_elearning_opt.webp')"></div><div><span class="fbn-eye">Programmes</span><h3>formations-fredericbarbey.com</h3><p>Petits programmes, initiations et parcours accessibles à votre rythme, 100 % en ligne.</p><span class="fbn-go"><i>→</i>Voir les programmes</span></div></a>
+<a class="fbn-door" href="https://www.youtube.com/c/FredericBarbey/featured" target="_blank" rel="noopener"><div class="fbn-door__img" style="background-image:url('/__l5e/assets-v1/816ec80b-4bb4-414d-8393-057e44fac06f/light_card_youtube_opt.webp')"></div><div><span class="fbn-eye">Gratuit</span><h3>YouTube</h3><p>Des centaines de séances d’hypnose, méditations et transmissions accessibles librement.</p><span class="fbn-go"><i>→</i>Voir la chaîne</span></div></a>
 </div></div></section>
-<section class="fbx-sec"><div class="fbx-w">
-<div class="fbx-photo" style="background-image:url('/__l5e/assets-v1/d8101e5a-d381-4db3-835e-9447d9f2908d/books_dedicace_premium_opt.webp')" role="img" aria-label="Livres de Frédéric Barbey"></div>
-<span class="fbx-eye">Auteur</span><h2 class="fbx-h2">Livres &amp; ouvrages</h2><div class="fbx-orn"><span></span></div>
-<p class="fbx-txt">Les livres de Frédéric Barbey prolongent ses enseignements autour de l’hypnose, de la conscience, de la spiritualité, de l’invisible et de la transformation intérieure.</p>
-<p class="fbx-txt">Retrouvez les ouvrages disponibles en librairie, en format numérique et certaines références diffusées uniquement sur Amazon.</p>
-<div class="fbx-tags"><span>Librairies</span><span>Numérique</span><span>Amazon</span></div>
-<div class="fbx-actions"><a class="fbx-btn" href="/livres/">Voir tous les livres</a></div>
+<section class="fbn-sec" style="padding-top:0"><div class="fbn-w fbn-split">
+<div class="fbn-pic" style="background-image:url('/__l5e/assets-v1/d8101e5a-d381-4db3-835e-9447d9f2908d/books_dedicace_premium_opt.webp')" role="img" aria-label="Livres de Frédéric Barbey"></div>
+<div><span class="fbn-eye">Auteur</span><h2 class="fbn-h2" style="margin:18px 0 30px">Livres &amp; <em>ouvrages</em></h2>
+<p class="fbn-txt">Les livres de Frédéric Barbey prolongent ses enseignements autour de l’hypnose, de la conscience, de la spiritualité, de l’invisible et de la transformation intérieure.</p>
+<p class="fbn-txt">Retrouvez les ouvrages disponibles en librairie, en format numérique et certaines références diffusées uniquement sur Amazon.</p>
+<div class="fbn-tags"><span>Librairies</span><span>Numérique</span><span>Amazon</span></div>
+<a class="fbn-ghost" href="/livres/">Voir tous les livres →</a></div>
 </div></section>
-<section class="fbx-sec fbx-cream"><div class="fbx-w">
-<div class="fbx-photo" style="background-image:url('/__l5e/assets-v1/269d396d-6536-43a2-95c4-65b8418214b4/LCadot-photographe-105-1024x684.jpg')" role="img" aria-label="Frédéric Barbey"></div>
-<h2 class="fbx-h2">Accompagner, transmettre, structurer.</h2><div class="fbx-orn"><span></span></div>
-<p class="fbx-txt">Que vous soyez praticien, thérapeute, coach ou simplement en chemin, l’enjeu est le même : avancer avec plus de conscience, de justesse et de profondeur.</p>
-<p class="fbx-txt">À travers ses formations, ses livres, ses vidéos et ses programmes en ligne, Frédéric Barbey transmet une approche qui unit cadre, expérience et présence humaine.</p>
+<section class="fbn-sec" style="background:var(--night2)"><div class="fbn-w fbn-split rev">
+<div class="fbn-pic" style="background-image:url('/__l5e/assets-v1/269d396d-6536-43a2-95c4-65b8418214b4/LCadot-photographe-105-1024x684.jpg')" role="img" aria-label="Frédéric Barbey"></div>
+<div><h2 class="fbn-quote">Accompagner, <em>transmettre,</em> structurer.</h2>
+<p class="fbn-txt">Que vous soyez praticien, thérapeute, coach ou simplement en chemin, l’enjeu est le même : avancer avec plus de conscience, de justesse et de profondeur.</p>
+<p class="fbn-txt">À travers ses formations, ses livres, ses vidéos et ses programmes en ligne, Frédéric Barbey transmet une approche qui unit cadre, expérience et présence humaine.</p></div>
 </div></section>
-<section class="fbx-sec fbx-news"><div class="fbx-w">
-<h2 class="fbx-h2">Recevoir les lettres du jeudi.</h2><div class="fbx-orn"><span></span></div>
-<p class="fbx-txt">Des réflexions, pratiques et inspirations pour nourrir votre chemin intérieur et votre posture d’accompagnement.</p>
-<div class="fbx-actions"><a class="fbx-btn gold" href="https://espace.formation-elearning.com/lettre-du-jeudi/">Recevoir les lettres du jeudi</a></div>
+<section class="fbn-sec fbn-news"><div class="fbn-w">
+<h2 class="fbn-h2">Recevoir <em>les lettres du jeudi.</em></h2>
+<p class="fbn-txt">Des réflexions, pratiques et inspirations pour nourrir votre chemin intérieur et votre posture d’accompagnement.</p>
+<a class="fbn-btn" href="https://espace.formation-elearning.com/lettre-du-jeudi/">Recevoir les lettres du jeudi →</a>
 </div></section>
 </div>
 

@@ -16,3 +16,4 @@
 - [x] « L’école » doit envoyer vers formations-fredericbarbey.com
 - Témoignages sur l'accueil : en attente des vrais textes de Frédéric
 - Ancienneté sur l'accueil : tranché le 30/11/2026, garder « Depuis plus de quinze ans », aucune modification
+- [x] Refonte audacieuse de l'accueil (carte blanche, 01/12/2026)

@@ -46,3 +46,4 @@ use the editor.
 - Sitemap is router-derived (src/lib/sitemap.ts); every route sets staticData.sitemap, matching the pages listed in the original sitemap minus redirects.
 - Original tracking is staged in src/lib/original-tracking.ts with exact hostname checks and separate consent/eligibility gates; keep it inactive until those decisions are resolved, to avoid preview traffic and unsafe sensitive-data transmission.
 - Contact submissions live in the private Lovable Cloud table contact_submissions; its dedicated server route stores validated input then sends the fixed contact template, keeping messages, recipient and template choice unreachable from browser code.
+- Home page (src/content/home.html) is a free design (dark night + gold, Cormorant Garamond/Inter), not a WordPress copy; why: owner gave carte blanche on 2026-12-01.
