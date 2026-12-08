@@ -1,0 +1,49 @@
+name: Retirer contact et Brevo
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Modifier
+        run: |
+          git rm -q src/routes/api/public/contact.ts src/content/contact.html src/lib/contact-form.ts src/lib/contact-validation.ts src/lib/email-templates/contact-notification.tsx src/test/contact-notification.test.ts src/test/contact-route.test.ts src/test/contact-validation.test.ts src/components/site/BrevoPopup.tsx
+          cat > src/routes/contact.tsx <<'TSX'
+          import { createFileRoute, redirect } from "@tanstack/react-router";
+
+          // Plus de formulaire de contact : l'ancienne adresse renvoie vers l'accueil.
+          export const Route = createFileRoute("/contact")({
+            staticData: { sitemap: false },
+            beforeLoad: () => {
+              throw redirect({ to: "/", statusCode: 301 });
+            },
+          });
+          TSX
+          sed -i 's/^          //' src/routes/contact.tsx
+          sed -i '/emplacement du formulaire d.inscription Brevo/d;/BrevoPopup reste disponible/d' src/routes/index.tsx
+          python3 - <<'PY'
+          import re
+          def ed(p,f):
+              s=open(p).read(); t=f(s)
+              assert t!=s, p
+              open(p,'w').write(t)
+          ed('src/routes/__root.tsx', lambda s: s.replace('import { submitContactForm } from "../lib/contact-form";\n','').replace('      if (form instanceof HTMLFormElement && form.matches("[data-fb-contact]")) {\n        e.preventDefault();\n        void submitContactForm(form);\n      }\n',''))
+          ed('src/lib/email-templates/registry.ts', lambda s: s.replace('import { template as contactNotificationTemplate } from "./contact-notification";\n','').replace('  "contact-notification": contactNotificationTemplate,\n',''))
+          ed('src/config/site.ts', lambda s: re.sub(r'export const BREVO_FORM_URL =\n  "[^"]+";\n','',s))
+          ed('src/fb-site.css', lambda s: re.sub(r"/\* Fenêtre d'inscription Brevo.*?\*/\n(\.fb-brevo-popup[^\n]*\n)+",'',s))
+          ed('src/content/stages.html', lambda s: re.sub(r'<p class="fb-stage-info-line"><strong>Inscriptions &amp; informations :</strong> écrivez directement à Séverine Barbey[^<]*</p><div class="fb-stage-actions">.*?</div>','',s,flags=re.S))
+          def presse(s):
+              a=s.find('<div class="elementor-element elementor-element-5f701b8'); b=s.find('<div class="elementor-element elementor-element-dfa0441')
+              assert 0<a<b
+              return s[:a]+s[b:]
+          ed('src/content/presse-et-rencontres.html', presse)
+          PY
+      - name: Enregistrer
+        run: |
+          git config user.name "fredericbarbey"
+          git config user.email "fredericbarbey@users.noreply.github.com"
+          git add -A src
+          git commit -m "Retrait du formulaire de contact et de Brevo"
+          git push
