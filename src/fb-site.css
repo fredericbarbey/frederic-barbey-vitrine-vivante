@@ -213,7 +213,7 @@ body.fb-force-mobile-menu .fb-mobile-v2-backdrop{position:fixed!important;inset:
     .fb-clean-home .fb-eyebrow{display:inline-flex;margin:0 0 22px;padding:9px 15px;border:1px solid rgba(197,162,90,.45);border-radius:999px;color:#8a6c27;font-size:12px;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,250,240,.7)}
     .fb-clean-home .fb-hero h1 span{display:block}.fb-clean-home h1{max-width:890px;margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(54px,7vw,104px);line-height:.92;letter-spacing:-.065em;font-weight:500;color:var(--ink)}
     .fb-clean-home .fb-lead{max-width:760px;margin:28px 0 0;color:#4e463c;font-size:clamp(17px,1.45vw,21px);line-height:1.72}
-    .fb-clean-home .fb-hero-photo{position:relative;border-radius:36px;overflow:hidden;min-height:430px;border:1px solid rgba(25,21,18,.10);box-shadow:0 32px 90px rgba(70,55,32,.22);background:url('/__l5e/assets-v1/d4096949-517a-42fe-b5ea-f9373f156c54/LCadot-photographe-63-1024x684.jpg') center/cover no-repeat}
+    .fb-clean-home .fb-hero-photo{position:relative;border-radius:36px;overflow:hidden;min-height:430px;border:1px solid rgba(25,21,18,.10);box-shadow:0 32px 90px rgba(70,55,32,.22);background:url('/lovable-assets/d4096949-517a-42fe-b5ea-f9373f156c54-LCadot-photographe-63-1024x684.jpg') center/cover no-repeat}
     .fb-clean-home .fb-hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,250,240,.05),rgba(16,24,43,.32))}
     .fb-clean-home .fb-photo-caption{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;padding:18px 20px;border-radius:24px;background:rgba(255,250,240,.86);backdrop-filter:blur(10px);box-shadow:0 18px 50px rgba(0,0,0,.16)}
     .fb-clean-home .fb-photo-caption strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:25px;line-height:1;color:var(--ink)}
@@ -240,20 +240,20 @@ body.fb-force-mobile-menu .fb-mobile-v2-backdrop{position:fixed!important;inset:
     .fb-clean-home .fb-card h3{margin:0 0 12px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,2.4vw,35px);line-height:1;letter-spacing:-.035em;color:#fffaf0;text-shadow:0 2px 16px rgba(0,0,0,.28)}
     .fb-clean-home .fb-card p{margin:0 0 18px;color:rgba(255,250,240,.86);font-size:15px;line-height:1.55;text-shadow:0 2px 12px rgba(0,0,0,.28)}
     .fb-clean-home .fb-card .fb-link{color:#fff0bd;font-weight:850;font-size:14px}
-    .fb-clean-home .bg-resonantia{--bg:url('/__l5e/assets-v1/ba1f9cbb-5490-462a-a8a7-c978ac8d7f8b/light_card_resonantia_opt.webp') center/cover no-repeat}
-    .fb-clean-home .bg-academie{--bg:url('/__l5e/assets-v1/0f81dbb2-f89c-4ffd-af41-6acb4adbd709/light_card_academie_opt.webp') center/cover no-repeat}
-    .fb-clean-home .bg-elearning{--bg:url('/__l5e/assets-v1/2eb6567f-4efb-4473-a9fc-08a15779c577/light_card_elearning_opt.webp') center/cover no-repeat}
-    .fb-clean-home .bg-youtube{--bg:url('/__l5e/assets-v1/816ec80b-4bb4-414d-8393-057e44fac06f/light_card_youtube_opt.webp') center/cover no-repeat}
+    .fb-clean-home .bg-resonantia{--bg:url('/lovable-assets/ba1f9cbb-5490-462a-a8a7-c978ac8d7f8b-light_card_resonantia_opt.webp') center/cover no-repeat}
+    .fb-clean-home .bg-academie{--bg:url('/lovable-assets/0f81dbb2-f89c-4ffd-af41-6acb4adbd709-light_card_academie_opt.webp') center/cover no-repeat}
+    .fb-clean-home .bg-elearning{--bg:url('/lovable-assets/2eb6567f-4efb-4473-a9fc-08a15779c577-light_card_elearning_opt.webp') center/cover no-repeat}
+    .fb-clean-home .bg-youtube{--bg:url('/lovable-assets/816ec80b-4bb4-414d-8393-057e44fac06f-light_card_youtube_opt.webp') center/cover no-repeat}
     .fb-clean-home .fb-books{padding:clamp(54px,7vw,88px) 0;background:#efe4d3;color:var(--ink)}
     .fb-clean-home .fb-books-box{display:grid;grid-template-columns:minmax(0,.9fr) minmax(320px,.7fr);gap:34px;align-items:center;padding:clamp(28px,4vw,54px);border-radius:34px;background:var(--cream);border:1px solid rgba(25,21,18,.10);box-shadow:0 28px 80px rgba(70,55,32,.13)}
-    .fb-clean-home .fb-books-visual{min-height:330px;border-radius:28px;background:linear-gradient(145deg,rgba(255,250,240,.18),rgba(16,24,43,.18)),url('/__l5e/assets-v1/d8101e5a-d381-4db3-835e-9447d9f2908d/books_dedicace_premium_opt.webp') center/cover no-repeat;box-shadow:0 22px 60px rgba(0,0,0,.16);border:1px solid rgba(25,21,18,.08)}
+    .fb-clean-home .fb-books-visual{min-height:330px;border-radius:28px;background:linear-gradient(145deg,rgba(255,250,240,.18),rgba(16,24,43,.18)),url('/lovable-assets/d8101e5a-d381-4db3-835e-9447d9f2908d-books_dedicace_premium_opt.webp') center/cover no-repeat;box-shadow:0 22px 60px rgba(0,0,0,.16);border:1px solid rgba(25,21,18,.08)}
     .fb-clean-home .fb-book-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
     .fb-clean-home .fb-book-tags span{padding:9px 12px;border-radius:999px;background:#f0e4d0;color:#5b4b31;font-size:13px;font-weight:800}
     .fb-clean-home .fb-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:24px;padding:14px 22px;border-radius:999px;background:var(--ink);color:#fffaf0!important;font-weight:850;white-space:nowrap;box-shadow:0 18px 42px rgba(25,21,18,.18)}
     .fb-clean-home .fb-button.gold{background:var(--gold);color:#191512!important}
     .fb-clean-home .fb-bio{padding:clamp(54px,7vw,88px) 0;background:var(--paper);color:var(--ink)}
     .fb-clean-home .fb-bio-card{display:grid;grid-template-columns:minmax(320px,.72fr) minmax(0,1fr);gap:36px;align-items:center;padding:clamp(28px,4vw,54px);border-radius:34px;background:var(--cream);box-shadow:0 28px 80px rgba(70,55,32,.12);border:1px solid var(--line)}
-    .fb-clean-home .fb-bio-photo{min-height:420px;border-radius:30px;background:url('/__l5e/assets-v1/3a9562f8-4102-420c-8265-ae9203c101a6/frederic-barbey-presse-youtube-1024x684.webp') center/cover no-repeat;box-shadow:0 22px 70px rgba(0,0,0,.14)}
+    .fb-clean-home .fb-bio-photo{min-height:420px;border-radius:30px;background:url('/lovable-assets/3a9562f8-4102-420c-8265-ae9203c101a6-frederic-barbey-presse-youtube-1024x684.webp') center/cover no-repeat;box-shadow:0 22px 70px rgba(0,0,0,.14)}
     .fb-clean-home .fb-newsletter{padding:clamp(56px,7vw,90px) 0;background:#f2eadb;color:var(--ink)}
     .fb-clean-home .fb-newsletter-box{padding:clamp(28px,4vw,52px);border-radius:34px;background:#10182b;color:#fffaf0;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;box-shadow:0 28px 80px rgba(16,24,43,.22)}
     .fb-clean-home .fb-newsletter h2{color:#fffaf0;font-size:clamp(36px,4.5vw,62px)}
@@ -273,7 +273,7 @@ body.fb-force-mobile-menu .fb-mobile-v2-backdrop{position:fixed!important;inset:
 .fb-clean-home .fb-card{padding:22px 20px}
 .fb-clean-home .fb-card h3{font-size:clamp(24px,2vw,29px)}
 .fb-clean-home .fb-card h3.fb-card-site{font-size:clamp(19px,1.55vw,22px);letter-spacing:-.01em;line-height:1.15;overflow-wrap:anywhere}
-.fb-clean-home .bg-rc{--bg:url('/__l5e/assets-v1/02df3e91-89bc-40d2-be80-ac27a6f6c3e6/resonance-coactive-praticien-table.jpg') 50% 40%/cover no-repeat}
+.fb-clean-home .bg-rc{--bg:url('/lovable-assets/02df3e91-89bc-40d2-be80-ac27a6f6c3e6-resonance-coactive-praticien-table.jpg') 50% 40%/cover no-repeat}
 @media(max-width:1100px){.fb-clean-home .fb-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.fb-clean-home .fb-card-grid{grid-template-columns:1fr}}
 .fb-clean-home .fb-card h3.fb-card-site{font-size:clamp(17px,1.5vw,19px);overflow-wrap:normal;letter-spacing:0}
