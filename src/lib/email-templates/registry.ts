@@ -1,5 +1,4 @@
 import type { ComponentType } from "react";
-import { template as contactNotificationTemplate } from "./contact-notification";
 
 export interface TemplateEntry {
   component: ComponentType<any>;
@@ -12,5 +11,4 @@ export interface TemplateEntry {
 
 /** Templates available to server-side notifications and the secured preview. */
 export const TEMPLATES: Record<string, TemplateEntry> = {
-  "contact-notification": contactNotificationTemplate,
 };

@@ -30,8 +30,6 @@ export const INTERNAL_MENU = [
 ] as const;
 
 export const ITIAKI_URL = "https://rdv.itiaki.com/frederic-barbey";
-export const BREVO_FORM_URL =
-  "https://7ba3946d.sibforms.com/serve/MUIFAE0Ry5uh60YWXPnpivr7Ujaac_3edAWjs-rfFs9W_rfF7JcBz_PmNRQKEg58dGGeE50eW59tzckbBcdFZSMyVRwPd5hkSB-P3UwC4VgBhovfTBcA2M5ayq5y1vr46hNT2Z5_aqElQvCWlHzv-yNLLVtNN9YN_RNgelwUC3v_EKc3Lp_Ih0ljE9QW8qWkxPjvweteO-s9igiz";
 
 export function pageHead(title: string, description: string, path: string, opts: { noindex?: boolean } = {}) {
   const meta: Array<Record<string, string>> = [{ title }];

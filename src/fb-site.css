@@ -336,10 +336,6 @@ body.page-id-17561 .page-header,body.page-id-373 .page-header,body.page-id-88600
 @media(max-width:980px){.fb-internal-text-menu-final{min-height:auto!important}.fb-internal-text-menu-final__inner{width:calc(100vw - 32px)!important;max-width:calc(100vw - 32px)!important;min-height:auto!important;padding:16px 0!important;align-items:flex-start!important;justify-content:flex-start!important;flex-direction:column!important;gap:14px!important}.fb-internal-text-menu-final__brand{font-size:22px!important}.fb-internal-text-menu-final__links{width:100%!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:11px 14px!important;justify-content:start!important}.fb-internal-text-menu-final__links a{font-size:12px!important;white-space:normal!important;line-height:1.2!important;text-align:left!important}}
 @media(max-width:420px){.fb-internal-text-menu-final__inner{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important}.fb-internal-text-menu-final__links{gap:9px 10px!important}.fb-internal-text-menu-final__links a{font-size:11.5px!important}}
 
-/* Fenêtre d'inscription Brevo (remplace la fenêtre Elementor) */
-.fb-brevo-popup{position:fixed;inset:0;z-index:2147483640;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px}
-.fb-brevo-popup__box{position:relative;background:#fff;max-width:100%;max-height:100%;overflow:auto}
-.fb-brevo-popup__close{position:absolute;top:4px;right:10px;font-size:28px;line-height:1;background:none;border:0;cursor:pointer;color:#333}
 .fb-internal-text-menu-final__links a[href="/coaching/#reserver"]{background:#191512;color:#fffaf0!important;padding:10px 18px;border-radius:999px}
 
 /* === Ambiance nuit et or (carte blanche 01/12/2026) === */

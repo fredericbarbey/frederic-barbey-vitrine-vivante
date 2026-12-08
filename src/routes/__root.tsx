@@ -16,7 +16,6 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SITE_IDENTITY, SITE_NAME, SITE_TITLE } from "../config/site";
 import { MobileMenu } from "../components/site/MobileMenu";
 import { SiteFooter } from "../components/site/SiteFooter";
-import { submitContactForm } from "../lib/contact-form";
 
 function NotFoundComponent() {
   return (
@@ -143,10 +142,6 @@ function RootComponent() {
       if (form?.matches("[data-fb-nosend]")) {
         e.preventDefault();
         return;
-      }
-      if (form instanceof HTMLFormElement && form.matches("[data-fb-contact]")) {
-        e.preventDefault();
-        void submitContactForm(form);
       }
     };
     document.addEventListener("click", onClick);
