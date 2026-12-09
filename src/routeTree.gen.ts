@@ -44,7 +44,6 @@ import { Route as PassageSurAbcTalkDeLaTranseHypnotiqueALaTranseMediumniqueRoute
 import { Route as PolitiqueDeConfidentialiteRouteImport } from './routes/politique-de-confidentialite'
 import { Route as PresseEtRencontresRouteImport } from './routes/presse-et-rencontres'
 import { Route as ProgrammeIneditGuerisonGenoKarmiqueRouteImport } from './routes/programme-inedit-guerison-geno-karmique'
-import { Route as ReouvertureAcademieDuSpirituel26MaiRouteImport } from './routes/reouverture-academie-du-spirituel-26-mai'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SortieDeDevenezMediumRouteImport } from './routes/sortie-de-devenez-medium'
 import { Route as SortieDeLaFormationFemininSacreEtSexualiteSacreeRouteImport } from './routes/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
@@ -69,7 +68,6 @@ import { Route as FormationsNonClasseRouteImport } from './routes/formations.non
 import { Route as FormationsSeFormerRouteImport } from './routes/formations.se-former'
 import { Route as MonCompteSplatRouteImport } from './routes/mon-compte/$'
 import { Route as PanierSplatRouteImport } from './routes/panier/$'
-import { Route as ApiPublicContactRouteImport } from './routes/api/public/contact'
 import { Route as FormationsActuIndexRouteImport } from './routes/formations.actu.index'
 import { Route as FormationsActuPage2RouteImport } from './routes/formations.actu.page.2'
 import { Route as FormationsActuPage3RouteImport } from './routes/formations.actu.page.3'
@@ -271,12 +269,6 @@ const ProgrammeIneditGuerisonGenoKarmiqueRoute =
     path: '/programme-inedit-guerison-geno-karmique',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ReouvertureAcademieDuSpirituel26MaiRoute =
-  ReouvertureAcademieDuSpirituel26MaiRouteImport.update({
-    id: '/reouverture-academie-du-spirituel-26-mai',
-    path: '/reouverture-academie-du-spirituel-26-mai',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -407,11 +399,6 @@ const PanierSplatRoute = PanierSplatRouteImport.update({
   path: '/panier/$',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicContactRoute = ApiPublicContactRouteImport.update({
-  id: '/api/public/contact',
-  path: '/api/public/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FormationsActuIndexRoute = FormationsActuIndexRouteImport.update({
   id: '/formations/actu/',
   path: '/formations/actu/',
@@ -470,7 +457,6 @@ export interface FileRoutesByFullPath {
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
   '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
-  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
   '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
@@ -495,7 +481,6 @@ export interface FileRoutesByFullPath {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
-  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
@@ -537,7 +522,6 @@ export interface FileRoutesByTo {
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
   '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
-  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
   '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
@@ -562,7 +546,6 @@ export interface FileRoutesByTo {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
-  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
@@ -605,7 +588,6 @@ export interface FileRoutesById {
   '/politique-de-confidentialite': typeof PolitiqueDeConfidentialiteRoute
   '/presse-et-rencontres': typeof PresseEtRencontresRoute
   '/programme-inedit-guerison-geno-karmique': typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
-  '/reouverture-academie-du-spirituel-26-mai': typeof ReouvertureAcademieDuSpirituel26MaiRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sortie-de-devenez-medium': typeof SortieDeDevenezMediumRoute
   '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree': typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
@@ -630,7 +612,6 @@ export interface FileRoutesById {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
-  '/api/public/contact': typeof ApiPublicContactRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
@@ -674,7 +655,6 @@ export interface FileRouteTypes {
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
     | '/programme-inedit-guerison-geno-karmique'
-    | '/reouverture-academie-du-spirituel-26-mai'
     | '/sitemap.xml'
     | '/sortie-de-devenez-medium'
     | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
@@ -699,7 +679,6 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
-    | '/api/public/contact'
     | '/formations/actu/'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
@@ -741,7 +720,6 @@ export interface FileRouteTypes {
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
     | '/programme-inedit-guerison-geno-karmique'
-    | '/reouverture-academie-du-spirituel-26-mai'
     | '/sitemap.xml'
     | '/sortie-de-devenez-medium'
     | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
@@ -766,7 +744,6 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
-    | '/api/public/contact'
     | '/formations/actu'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
@@ -808,7 +785,6 @@ export interface FileRouteTypes {
     | '/politique-de-confidentialite'
     | '/presse-et-rencontres'
     | '/programme-inedit-guerison-geno-karmique'
-    | '/reouverture-academie-du-spirituel-26-mai'
     | '/sitemap.xml'
     | '/sortie-de-devenez-medium'
     | '/sortie-de-la-formation-feminin-sacre-et-sexualite-sacree'
@@ -833,7 +809,6 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
-    | '/api/public/contact'
     | '/formations/actu/'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
@@ -876,7 +851,6 @@ export interface RootRouteChildren {
   PolitiqueDeConfidentialiteRoute: typeof PolitiqueDeConfidentialiteRoute
   PresseEtRencontresRoute: typeof PresseEtRencontresRoute
   ProgrammeIneditGuerisonGenoKarmiqueRoute: typeof ProgrammeIneditGuerisonGenoKarmiqueRoute
-  ReouvertureAcademieDuSpirituel26MaiRoute: typeof ReouvertureAcademieDuSpirituel26MaiRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SortieDeDevenezMediumRoute: typeof SortieDeDevenezMediumRoute
   SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute: typeof SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute
@@ -901,7 +875,6 @@ export interface RootRouteChildren {
   FormationsSeFormerRoute: typeof FormationsSeFormerRoute
   MonCompteSplatRoute: typeof MonCompteSplatRoute
   PanierSplatRoute: typeof PanierSplatRoute
-  ApiPublicContactRoute: typeof ApiPublicContactRoute
   FormationsActuIndexRoute: typeof FormationsActuIndexRoute
   FormationsActuPage2Route: typeof FormationsActuPage2Route
   FormationsActuPage3Route: typeof FormationsActuPage3Route
@@ -1155,13 +1128,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgrammeIneditGuerisonGenoKarmiqueRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/reouverture-academie-du-spirituel-26-mai': {
-      id: '/reouverture-academie-du-spirituel-26-mai'
-      path: '/reouverture-academie-du-spirituel-26-mai'
-      fullPath: '/reouverture-academie-du-spirituel-26-mai'
-      preLoaderRoute: typeof ReouvertureAcademieDuSpirituel26MaiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -1330,13 +1296,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PanierSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/contact': {
-      id: '/api/public/contact'
-      path: '/api/public/contact'
-      fullPath: '/api/public/contact'
-      preLoaderRoute: typeof ApiPublicContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/formations/actu/': {
       id: '/formations/actu/'
       path: '/formations/actu'
@@ -1418,8 +1377,6 @@ const rootRouteChildren: RootRouteChildren = {
   PresseEtRencontresRoute: PresseEtRencontresRoute,
   ProgrammeIneditGuerisonGenoKarmiqueRoute:
     ProgrammeIneditGuerisonGenoKarmiqueRoute,
-  ReouvertureAcademieDuSpirituel26MaiRoute:
-    ReouvertureAcademieDuSpirituel26MaiRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SortieDeDevenezMediumRoute: SortieDeDevenezMediumRoute,
   SortieDeLaFormationFemininSacreEtSexualiteSacreeRoute:
@@ -1450,7 +1407,6 @@ const rootRouteChildren: RootRouteChildren = {
   FormationsSeFormerRoute: FormationsSeFormerRoute,
   MonCompteSplatRoute: MonCompteSplatRoute,
   PanierSplatRoute: PanierSplatRoute,
-  ApiPublicContactRoute: ApiPublicContactRoute,
   FormationsActuIndexRoute: FormationsActuIndexRoute,
   FormationsActuPage2Route: FormationsActuPage2Route,
   FormationsActuPage3Route: FormationsActuPage3Route,

@@ -241,7 +241,6 @@ body.fb-force-mobile-menu .fb-mobile-v2-backdrop{position:fixed!important;inset:
     .fb-clean-home .fb-card p{margin:0 0 18px;color:rgba(255,250,240,.86);font-size:15px;line-height:1.55;text-shadow:0 2px 12px rgba(0,0,0,.28)}
     .fb-clean-home .fb-card .fb-link{color:#fff0bd;font-weight:850;font-size:14px}
     .fb-clean-home .bg-resonantia{--bg:url('/lovable-assets/ba1f9cbb-5490-462a-a8a7-c978ac8d7f8b-light_card_resonantia_opt.webp') center/cover no-repeat}
-    .fb-clean-home .bg-academie{--bg:url('/lovable-assets/0f81dbb2-f89c-4ffd-af41-6acb4adbd709-light_card_academie_opt.webp') center/cover no-repeat}
     .fb-clean-home .bg-elearning{--bg:url('/lovable-assets/2eb6567f-4efb-4473-a9fc-08a15779c577-light_card_elearning_opt.webp') center/cover no-repeat}
     .fb-clean-home .bg-youtube{--bg:url('/lovable-assets/816ec80b-4bb4-414d-8393-057e44fac06f-light_card_youtube_opt.webp') center/cover no-repeat}
     .fb-clean-home .fb-books{padding:clamp(54px,7vw,88px) 0;background:#efe4d3;color:var(--ink)}
