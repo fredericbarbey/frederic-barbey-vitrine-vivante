@@ -1,7 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import html from "@/content/home.html?raw";
 import { HtmlContent } from "@/components/site/HtmlContent";
-import { SITE_TITLE, pageHead } from "@/config/site";
+import { ROULOTTE_URL, SITE_TITLE, pageHead } from "@/config/site";
+
+// Le contenu brut de l'accueil porte le jeton {{ROULOTTE_URL}} : la destination
+// vient de la constante unique du fichier de réglages.
+const homeHtml = html.replaceAll("{{ROULOTTE_URL}}", ROULOTTE_URL);
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
@@ -17,7 +21,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <HtmlContent html={html} />
+      <HtmlContent html={homeHtml} />
     </>
   );
 }

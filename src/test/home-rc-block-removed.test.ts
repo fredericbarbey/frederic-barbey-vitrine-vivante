@@ -19,8 +19,8 @@ describe("Bloc Résonance Coactive retiré de l'accueil", () => {
   });
 
   it("garde les sections voisines dans l'ordre", () => {
-    const hero = HOME_HTML.indexOf('class="fb-hero"');
-    const cards = HOME_HTML.indexOf('class="fb-section-cards"');
+    const hero = HOME_HTML.indexOf('class="fbn-hero"');
+    const cards = HOME_HTML.indexOf('class="fbn-doors"');
     const booking = HOME_HTML.indexOf('class="fb-home-booking"');
     expect(hero).toBeGreaterThanOrEqual(0);
     expect(hero).toBeLessThan(cards);

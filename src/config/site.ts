@@ -6,6 +6,9 @@ export const SITE_FOOTER_INTRO = `${SITE_IDENTITY} Livres, stages et séances in
 export const THURSDAY_LETTERS_URL = "https://espace.formation-elearning.com/lettre-du-jeudi/";
 // Destination du lien « L'école », dans les menus et le pied de page.
 export const SCHOOL_URL = "https://formations-fredericbarbey.com/";
+// Destination du lien « La Roulotte », dans les menus. À changer ici uniquement :
+// l'adresse déménagera bientôt sur ce site.
+export const ROULOTTE_URL = "https://academieduspirituel.com/la-roulotte";
 
 export const MOBILE_MENU = [
   { label: "Accueil", href: "/" },
@@ -16,6 +19,7 @@ export const MOBILE_MENU = [
   { label: "Livres", href: "/livres/" },
   { label: "Les lettres du jeudi", href: THURSDAY_LETTERS_URL },
   { label: "À propos", href: "/histoire/" },
+  { label: "La Roulotte", href: ROULOTTE_URL, newTab: true },
   { label: "Réserver", href: "/coaching/#reserver" },
 ] as const;
 
@@ -26,6 +30,7 @@ export const INTERNAL_MENU = [
   { label: "Actualités", href: "/actu/" },
   { label: "Livres", href: "/livres/" },
   { label: "À propos", href: "/histoire/" },
+  { label: "La Roulotte", href: ROULOTTE_URL, newTab: true },
   { label: "Réserver", href: "/coaching/#reserver" },
 ] as const;
 

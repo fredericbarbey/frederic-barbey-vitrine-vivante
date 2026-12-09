@@ -7,7 +7,9 @@ export function InternalNav() {
         <a className="fb-internal-text-menu-final__brand" href="/">{SITE_NAME}</a>
         <div className="fb-internal-text-menu-final__links">
           {INTERNAL_MENU.map((l) => (
-            <a key={l.label} href={l.href}>{l.label}</a>
+            <a key={l.label} href={l.href} {...("newTab" in l ? { target: "_blank", rel: "noopener" } : {})}>
+              {l.label}
+            </a>
           ))}
         </div>
       </div>
