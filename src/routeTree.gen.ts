@@ -66,9 +66,13 @@ import { Route as FormationsBlogRouteImport } from './routes/formations.blog'
 import { Route as FormationsEtAussiRouteImport } from './routes/formations.et-aussi'
 import { Route as FormationsNonClasseRouteImport } from './routes/formations.non-classe'
 import { Route as FormationsSeFormerRouteImport } from './routes/formations.se-former'
+import { Route as LaRoulotteIndexRouteImport } from './routes/la-roulotte.index'
 import { Route as MonCompteSplatRouteImport } from './routes/mon-compte/$'
 import { Route as PanierSplatRouteImport } from './routes/panier/$'
+import { Route as ApiPublicRoulotteRepriseRouteImport } from './routes/api/public/roulotte-reprise'
 import { Route as FormationsActuIndexRouteImport } from './routes/formations.actu.index'
+import { Route as LaRoulotteConsultationTokenRouteImport } from './routes/la-roulotte.consultation.$token'
+import { Route as ApiPublicAstroPdfTokenRouteImport } from './routes/api/public/astro-pdf.$token'
 import { Route as FormationsActuPage2RouteImport } from './routes/formations.actu.page.2'
 import { Route as FormationsActuPage3RouteImport } from './routes/formations.actu.page.3'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
@@ -389,6 +393,11 @@ const FormationsSeFormerRoute = FormationsSeFormerRouteImport.update({
   path: '/formations/se-former',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LaRoulotteIndexRoute = LaRoulotteIndexRouteImport.update({
+  id: '/la-roulotte/',
+  path: '/la-roulotte/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MonCompteSplatRoute = MonCompteSplatRouteImport.update({
   id: '/mon-compte/$',
   path: '/mon-compte/$',
@@ -399,9 +408,26 @@ const PanierSplatRoute = PanierSplatRouteImport.update({
   path: '/panier/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicRoulotteRepriseRoute =
+  ApiPublicRoulotteRepriseRouteImport.update({
+    id: '/api/public/roulotte-reprise',
+    path: '/api/public/roulotte-reprise',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FormationsActuIndexRoute = FormationsActuIndexRouteImport.update({
   id: '/formations/actu/',
   path: '/formations/actu/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaRoulotteConsultationTokenRoute =
+  LaRoulotteConsultationTokenRouteImport.update({
+    id: '/la-roulotte/consultation/$token',
+    path: '/la-roulotte/consultation/$token',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicAstroPdfTokenRoute = ApiPublicAstroPdfTokenRouteImport.update({
+  id: '/api/public/astro-pdf/$token',
+  path: '/api/public/astro-pdf/$token',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FormationsActuPage2Route = FormationsActuPage2RouteImport.update({
@@ -481,7 +507,11 @@ export interface FileRoutesByFullPath {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/la-roulotte/': typeof LaRoulotteIndexRoute
+  '/api/public/roulotte-reprise': typeof ApiPublicRoulotteRepriseRoute
+  '/la-roulotte/consultation/$token': typeof LaRoulotteConsultationTokenRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
+  '/api/public/astro-pdf/$token': typeof ApiPublicAstroPdfTokenRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -546,7 +576,11 @@ export interface FileRoutesByTo {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/la-roulotte': typeof LaRoulotteIndexRoute
+  '/api/public/roulotte-reprise': typeof ApiPublicRoulotteRepriseRoute
+  '/la-roulotte/consultation/$token': typeof LaRoulotteConsultationTokenRoute
   '/formations/actu': typeof FormationsActuIndexRoute
+  '/api/public/astro-pdf/$token': typeof ApiPublicAstroPdfTokenRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -612,7 +646,11 @@ export interface FileRoutesById {
   '/formations/se-former': typeof FormationsSeFormerRoute
   '/mon-compte/$': typeof MonCompteSplatRoute
   '/panier/$': typeof PanierSplatRoute
+  '/la-roulotte/': typeof LaRoulotteIndexRoute
+  '/api/public/roulotte-reprise': typeof ApiPublicRoulotteRepriseRoute
+  '/la-roulotte/consultation/$token': typeof LaRoulotteConsultationTokenRoute
   '/formations/actu/': typeof FormationsActuIndexRoute
+  '/api/public/astro-pdf/$token': typeof ApiPublicAstroPdfTokenRoute
   '/formations/actu/page/2': typeof FormationsActuPage2Route
   '/formations/actu/page/3': typeof FormationsActuPage3Route
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -679,7 +717,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/la-roulotte/'
+    | '/api/public/roulotte-reprise'
+    | '/la-roulotte/consultation/$token'
     | '/formations/actu/'
+    | '/api/public/astro-pdf/$token'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
     | '/lovable/email/transactional/preview'
@@ -744,7 +786,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/la-roulotte'
+    | '/api/public/roulotte-reprise'
+    | '/la-roulotte/consultation/$token'
     | '/formations/actu'
+    | '/api/public/astro-pdf/$token'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
     | '/lovable/email/transactional/preview'
@@ -809,7 +855,11 @@ export interface FileRouteTypes {
     | '/formations/se-former'
     | '/mon-compte/$'
     | '/panier/$'
+    | '/la-roulotte/'
+    | '/api/public/roulotte-reprise'
+    | '/la-roulotte/consultation/$token'
     | '/formations/actu/'
+    | '/api/public/astro-pdf/$token'
     | '/formations/actu/page/2'
     | '/formations/actu/page/3'
     | '/lovable/email/transactional/preview'
@@ -875,7 +925,11 @@ export interface RootRouteChildren {
   FormationsSeFormerRoute: typeof FormationsSeFormerRoute
   MonCompteSplatRoute: typeof MonCompteSplatRoute
   PanierSplatRoute: typeof PanierSplatRoute
+  LaRoulotteIndexRoute: typeof LaRoulotteIndexRoute
+  ApiPublicRoulotteRepriseRoute: typeof ApiPublicRoulotteRepriseRoute
+  LaRoulotteConsultationTokenRoute: typeof LaRoulotteConsultationTokenRoute
   FormationsActuIndexRoute: typeof FormationsActuIndexRoute
+  ApiPublicAstroPdfTokenRoute: typeof ApiPublicAstroPdfTokenRoute
   FormationsActuPage2Route: typeof FormationsActuPage2Route
   FormationsActuPage3Route: typeof FormationsActuPage3Route
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
@@ -1282,6 +1336,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FormationsSeFormerRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/la-roulotte/': {
+      id: '/la-roulotte/'
+      path: '/la-roulotte'
+      fullPath: '/la-roulotte/'
+      preLoaderRoute: typeof LaRoulotteIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mon-compte/$': {
       id: '/mon-compte/$'
       path: '/mon-compte/$'
@@ -1296,11 +1357,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PanierSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/roulotte-reprise': {
+      id: '/api/public/roulotte-reprise'
+      path: '/api/public/roulotte-reprise'
+      fullPath: '/api/public/roulotte-reprise'
+      preLoaderRoute: typeof ApiPublicRoulotteRepriseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/formations/actu/': {
       id: '/formations/actu/'
       path: '/formations/actu'
       fullPath: '/formations/actu/'
       preLoaderRoute: typeof FormationsActuIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/la-roulotte/consultation/$token': {
+      id: '/la-roulotte/consultation/$token'
+      path: '/la-roulotte/consultation/$token'
+      fullPath: '/la-roulotte/consultation/$token'
+      preLoaderRoute: typeof LaRoulotteConsultationTokenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/astro-pdf/$token': {
+      id: '/api/public/astro-pdf/$token'
+      path: '/api/public/astro-pdf/$token'
+      fullPath: '/api/public/astro-pdf/$token'
+      preLoaderRoute: typeof ApiPublicAstroPdfTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/formations/actu/page/2': {
@@ -1407,7 +1489,11 @@ const rootRouteChildren: RootRouteChildren = {
   FormationsSeFormerRoute: FormationsSeFormerRoute,
   MonCompteSplatRoute: MonCompteSplatRoute,
   PanierSplatRoute: PanierSplatRoute,
+  LaRoulotteIndexRoute: LaRoulotteIndexRoute,
+  ApiPublicRoulotteRepriseRoute: ApiPublicRoulotteRepriseRoute,
+  LaRoulotteConsultationTokenRoute: LaRoulotteConsultationTokenRoute,
   FormationsActuIndexRoute: FormationsActuIndexRoute,
+  ApiPublicAstroPdfTokenRoute: ApiPublicAstroPdfTokenRoute,
   FormationsActuPage2Route: FormationsActuPage2Route,
   FormationsActuPage3Route: FormationsActuPage3Route,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,

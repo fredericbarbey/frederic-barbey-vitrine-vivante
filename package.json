@@ -74,7 +74,11 @@
     "@lovable.dev/email-js": "0.8.0",
     "@lovable.dev/webhooks-js": "0.0.3",
     "@react-email/components": "^1.0.12",
-    "@react-email/render": "^2.0.10"
+    "@react-email/render": "^2.0.10",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@workermailer/smtp": "0.2.1",
+    "astronomy-engine": "^2.1.19",
+    "pdf-lib": "^1.17.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",

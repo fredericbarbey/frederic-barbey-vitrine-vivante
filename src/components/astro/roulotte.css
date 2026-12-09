@@ -1,0 +1,152 @@
+/*
+ * La Roulotte de l'Académie : même charte claire que l'Académie,
+ * avec une seule touche propre, le velours rouge sombre en liseré.
+ */
+.roulotte {
+  --roulotte-velvet: oklch(0.42 0.12 22);
+  --roulotte-glow: oklch(0.85 0.1 88 / 30%);
+  color: var(--foreground);
+}
+
+/* Lumière dorée très légère en haut de section. */
+.roulotte-glow {
+  background-image: radial-gradient(ellipse 60% 40% at 50% 0%, var(--roulotte-glow), transparent 70%);
+}
+
+/* Liseré de velours, signature de la Roulotte. */
+.roulotte-ribbon {
+  border-top: 4px solid var(--roulotte-velvet);
+}
+
+/* Fiches de la Roulotte : simple cadre clair. */
+.roulotte-frame {
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-elegant);
+}
+
+/* Cartes qui se retournent pendant l'analyse. */
+@keyframes roulotte-flip {
+  0%, 35% { transform: rotateY(0deg); }
+  50%, 85% { transform: rotateY(180deg); }
+  100% { transform: rotateY(360deg); }
+}
+.roulotte-flip {
+  animation: roulotte-flip 4.5s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+@keyframes roulotte-flame {
+  0%, 100% { transform: scaleY(1) translateY(0); opacity: 0.9; }
+  50% { transform: scaleY(1.12) translateY(-2px); opacity: 1; }
+}
+.roulotte-flame {
+  animation: roulotte-flame 1.6s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* ---------- Compte-rendu ---------- */
+
+/* Symboles astrologiques toujours en texte, jamais en emoji. */
+.roulotte-glyph {
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols", "DejaVu Sans", var(--font-sans), sans-serif;
+  font-variant-emoji: text;
+  line-height: 1;
+}
+.roulotte-velvet {
+  color: var(--roulotte-velvet);
+}
+.roulotte-velvet-bg {
+  background-color: var(--roulotte-velvet);
+}
+
+/* Petit filet doré terminé par une étoile, sous les titres. */
+.roulotte-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--primary);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+.roulotte-rule::before {
+  content: "";
+  width: 2.75rem;
+  height: 1px;
+  background: currentColor;
+}
+
+/* Ornement centré entre deux chapitres. */
+.roulotte-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--primary);
+  font-size: 0.8rem;
+  line-height: 1;
+}
+.roulotte-ornament::before,
+.roulotte-ornament::after {
+  content: "";
+  width: 4.5rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+/* Lettrine dorée au début de chaque chapitre. */
+.roulotte-dropcap::first-letter {
+  float: left;
+  margin: 0.32rem 0.6rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 4.4rem;
+  font-weight: 700;
+  line-height: 0.8;
+  color: var(--primary);
+}
+
+/* Médaille des nombres : double cercle doré. */
+.roulotte-medal {
+  background: var(--card);
+  box-shadow:
+    0 0 0 1px var(--primary),
+    0 0 0 5px var(--card),
+    0 0 0 6px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+
+/* Cartes du tirage : distribuées une à une, légère élévation au survol. */
+@keyframes roulotte-deal {
+  from {
+    opacity: 0;
+    transform: translateY(18px) rotate(-2deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.roulotte-deal {
+  animation: roulotte-deal 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.roulotte-tarot {
+  transition: transform 0.3s ease;
+}
+.roulotte-tarot:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roulotte-flip,
+  .roulotte-flame,
+  .roulotte-deal {
+    animation: none;
+  }
+  .roulotte-tarot:hover {
+    transform: none;
+  }
+}
+
+@media print {
+  .roulotte-deal {
+    animation: none;
+  }
+}
