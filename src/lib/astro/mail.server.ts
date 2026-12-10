@@ -23,7 +23,7 @@ export async function envoyerMailRoulotte(envoi: Envoi): Promise<{ ok: boolean; 
       port,
       secure: port === 465,
       startTls: port !== 465,
-      credentials: { username: user, password },
+      authType: ["plain", "login"], credentials: { username: user, password },
       logLevel: LogLevel.NONE,
       socketTimeoutMs: 20000,
       responseTimeoutMs: 20000,
